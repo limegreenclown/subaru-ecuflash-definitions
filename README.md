@@ -43,10 +43,6 @@ Match the internal ID of your ROM, not just the car. The same car can have sever
 - [S209 and its factory strategy](notes/sti-s209.md)
 - [32BITBASE changes](notes/32bitbase-changes.md)
 
-## Not included
-
-No ROM files. They are copyrighted, and a ROM read from a car can contain its VIN.
-
 ## Credits
 
 This builds on work by the RomRaider community and SubaruDefs contributors (Merp, RomRaider, TD-D), Tactrix, Riley McDowell's OpenFlatFour, Dmitry Ilatovsky's DimeMod and MattPerser's SubaruRoms. Claude (Anthropic) helped match tables, trace code and write the notes.
