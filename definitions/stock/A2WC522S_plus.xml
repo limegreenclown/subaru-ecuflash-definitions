@@ -1,0 +1,571 @@
+<rom>
+	<romid>
+		<xmlid>A2WC522S</xmlid>
+		<internalidaddress>2000</internalidaddress>
+		<internalidstring>A2WC522S</internalidstring>
+		<ecuid>2F12795606</ecuid>
+		<make>Subaru</make>
+		<market>USDM</market>
+		<model>Outback</model>
+		<submodel>XT</submodel>
+		<transmission>MT</transmission>
+		<year>05</year>
+		<flashmethod>sti05</flashmethod>
+		<memmodel>SH7058</memmodel>
+		<checksummodule>subarudbw</checksummodule>
+	</romid>
+
+	<include>A2WC521N</include>
+
+	<notes>2014/05/22 [Tactrix] Tactrix definition auto cleaned|merged w/ RomRaiderGitHubAlphaMay2014.
+</notes>
+
+	<!-- Added 2026-12-29 for the 2005 Outback XT, ROM A2WC522S. Matched by machine code to the 2006 A2WF200S expanded definition. Transmission-specific tables are the manual versions. UNTESTED ON CAR. -->
+
+	<table name="Surge Retard Gear 1" category="Ignition Timing - Tip-in Surge Retard" type="2D" userlevel="4" address="C9B68">
+		<scaling units="Timing (degrees)" toexpr="(x*0.3515625)-45" frexpr="(x+45)/0.3515625" format="%.1f" inc="0.5" storagetype="uint8"/>
+		<table name="Torque Demand Rise Rate" type="Y Axis" elements="8" address="C9B48">
+			<scaling units="Torque Demand Rise Rate" toexpr="x" frexpr="x" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Manual transmission. Timing removed to stop driveline bucking just after a sharp tip-in from light throttle. This is the full amount before the oscillation, throttle and coolant multipliers. It is not knock retard, but it can look like it in a log.</description>
+	</table>
+
+	<table name="Surge Retard Gear 2" category="Ignition Timing - Tip-in Surge Retard" type="2D" userlevel="4" address="C9BB8">
+		<scaling units="Timing (degrees)" toexpr="(x*0.3515625)-45" frexpr="(x+45)/0.3515625" format="%.1f" inc="0.5" storagetype="uint8"/>
+		<table name="Torque Demand Rise Rate" type="Y Axis" elements="8" address="C9B98">
+			<scaling units="Torque Demand Rise Rate" toexpr="x" frexpr="x" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Manual transmission. Timing removed to stop driveline bucking just after a sharp tip-in from light throttle. This is the full amount before the oscillation, throttle and coolant multipliers. It is not knock retard, but it can look like it in a log.</description>
+	</table>
+
+	<table name="Surge Retard Gear 3" category="Ignition Timing - Tip-in Surge Retard" type="2D" userlevel="4" address="C9C08">
+		<scaling units="Timing (degrees)" toexpr="(x*0.3515625)-45" frexpr="(x+45)/0.3515625" format="%.1f" inc="0.5" storagetype="uint8"/>
+		<table name="Torque Demand Rise Rate" type="Y Axis" elements="8" address="C9BE8">
+			<scaling units="Torque Demand Rise Rate" toexpr="x" frexpr="x" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Manual transmission. Timing removed to stop driveline bucking just after a sharp tip-in from light throttle. This is the full amount before the oscillation, throttle and coolant multipliers. It is not knock retard, but it can look like it in a log.</description>
+	</table>
+
+	<table name="Surge Retard Gear 4" category="Ignition Timing - Tip-in Surge Retard" type="2D" userlevel="4" address="C9C58">
+		<scaling units="Timing (degrees)" toexpr="(x*0.3515625)-45" frexpr="(x+45)/0.3515625" format="%.1f" inc="0.5" storagetype="uint8"/>
+		<table name="Torque Demand Rise Rate" type="Y Axis" elements="8" address="C9C38">
+			<scaling units="Torque Demand Rise Rate" toexpr="x" frexpr="x" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Manual transmission. Timing removed to stop driveline bucking just after a sharp tip-in from light throttle. This is the full amount before the oscillation, throttle and coolant multipliers. It is not knock retard, but it can look like it in a log.</description>
+	</table>
+
+	<table name="Surge Retard Gear 5" category="Ignition Timing - Tip-in Surge Retard" type="2D" userlevel="4" address="C9CA8">
+		<scaling units="Timing (degrees)" toexpr="(x*0.3515625)-45" frexpr="(x+45)/0.3515625" format="%.1f" inc="0.5" storagetype="uint8"/>
+		<table name="Torque Demand Rise Rate" type="Y Axis" elements="8" address="C9C88">
+			<scaling units="Torque Demand Rise Rate" toexpr="x" frexpr="x" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Manual transmission. Timing removed to stop driveline bucking just after a sharp tip-in from light throttle. This is the full amount before the oscillation, throttle and coolant multipliers. It is not knock retard, but it can look like it in a log.</description>
+	</table>
+
+	<table name="Surge Retard Multiplier (ECT)" category="Ignition Timing - Tip-in Surge Retard" type="2D" userlevel="4" address="C9D10">
+		<scaling units="Multiplier (%)" toexpr="x*0.78125" frexpr="x/0.78125" format="%.0f" inc="5" storagetype="uint8"/>
+		<table name="Coolant" type="Y Axis" elements="16" address="C984C">
+			<scaling units="Coolant (F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Manual transmission. Multiplies all Surge Retard tables by coolant temperature. 100 = full amount.</description>
+	</table>
+
+	<table name="Hard Accel Enrichment RPM Range" category="Fueling - Hard Accel Enrichment" type="2D" userlevel="4" address="C7448">
+		<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="2">
+			<data>Minimum</data>
+			<data>Maximum</data>
+		</table>
+		<description>Engine speed range in which this enrichment can arm. It adds fuel during steady, strong acceleration in 3rd, 4th and 5th gear. Timing Compensation B (IAT) only adds timing while it is active.</description>
+	</table>
+
+	<table name="Hard Accel Enrichment Maximum Load" category="Fueling - Hard Accel Enrichment" type="2D" userlevel="4" address="C7450">
+		<scaling units="Engine Load (g/rev)" toexpr="x" frexpr="x" format="%.2f" inc="0.05" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Maximum</data>
+		</table>
+		<description>Highest engine load at which this enrichment can arm.</description>
+	</table>
+
+	<table name="Hard Accel Enrichment Minimum Load" category="Fueling - Hard Accel Enrichment" type="2D" userlevel="4" address="C7454">
+		<scaling units="Engine Load (g/rev)" toexpr="x" frexpr="x" format="%.2f" inc="0.05" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Minimum</data>
+		</table>
+		<description>Lowest engine load at which this enrichment can arm.</description>
+	</table>
+
+	<table name="Hard Accel Enrichment Minimum Coolant" category="Fueling - Hard Accel Enrichment" type="2D" userlevel="4" address="C745C">
+		<scaling units="Degrees F" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Minimum</data>
+		</table>
+		<description>Coolant temperature needed for this enrichment to arm.</description>
+	</table>
+
+	<table name="Hard Accel Enrichment Entry Lambda" category="Fueling - Hard Accel Enrichment" type="2D" userlevel="4" address="C7464">
+		<scaling units="Lambda" toexpr="x" frexpr="x" format="%.3f" inc="0.01" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Entry</data>
+		</table>
+		<description>Lambda ceiling the ECU jumps to when this enrichment triggers.</description>
+	</table>
+
+	<table name="Hard Accel Enrichment Minimum Lambda" category="Fueling - Hard Accel Enrichment" type="2D" userlevel="4" address="C85B8">
+		<scaling units="Lambda" toexpr="x*0.000122070312" frexpr="x/0.000122070312" format="%.3f" inc="0.01" storagetype="uint16" endian="big"/>
+		<table name="Temperature" type="Y Axis" elements="16" address="C8578">
+			<scaling units="Temperature (F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Richest lambda ceiling this enrichment can ramp to.</description>
+	</table>
+
+	<table name="Hard Accel Enrichment Minimum Throttle (IAT)" category="Fueling - Hard Accel Enrichment" type="2D" userlevel="4" address="C8318">
+		<scaling units="Throttle Angle (degrees)" toexpr="x*0.001907377737" frexpr="x/0.001907377737" format="%.1f" inc="1" storagetype="uint16" endian="big"/>
+		<table name="Intake Temperature" type="Y Axis" elements="16" address="C82D8">
+			<scaling units="Intake Temperature (F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Throttle opening needed for this enrichment to arm.</description>
+	</table>
+
+	<table name="Hard Accel Enrichment Trigger Level Gear 3" category="Fueling - Hard Accel Enrichment" type="2D" userlevel="4" address="C8378">
+		<scaling units="RPM per 32 ms" toexpr="x*0.1953125" frexpr="x/0.1953125" format="%.1f" inc="1" storagetype="uint16" endian="big"/>
+		<table name="Intake Temperature" type="Y Axis" elements="16" address="C8338">
+			<scaling units="Intake Temperature (F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Manual transmission. How fast rpm must be rising to trigger this enrichment. The time unit comes from the newer ECUs and was not confirmed here. There are no 1st or 2nd gear tables because it does not arm in those gears.</description>
+	</table>
+
+	<table name="Hard Accel Enrichment Trigger Level Gear 4" category="Fueling - Hard Accel Enrichment" type="2D" userlevel="4" address="C83D8">
+		<scaling units="RPM per 32 ms" toexpr="x*0.1953125" frexpr="x/0.1953125" format="%.1f" inc="1" storagetype="uint16" endian="big"/>
+		<table name="Intake Temperature" type="Y Axis" elements="16" address="C8398">
+			<scaling units="Intake Temperature (F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Manual transmission. How fast rpm must be rising to trigger this enrichment. The time unit comes from the newer ECUs and was not confirmed here. There are no 1st or 2nd gear tables because it does not arm in those gears.</description>
+	</table>
+
+	<table name="Hard Accel Enrichment Trigger Level Gear 5" category="Fueling - Hard Accel Enrichment" type="2D" userlevel="4" address="C8438">
+		<scaling units="RPM per 32 ms" toexpr="x*0.1953125" frexpr="x/0.1953125" format="%.1f" inc="1" storagetype="uint16" endian="big"/>
+		<table name="Intake Temperature" type="Y Axis" elements="16" address="C83F8">
+			<scaling units="Intake Temperature (F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Manual transmission. How fast rpm must be rising to trigger this enrichment. The time unit comes from the newer ECUs and was not confirmed here. There are no 1st or 2nd gear tables because it does not arm in those gears.</description>
+	</table>
+
+	<table name="Overheat Enrichment Coolant Activation (On)" category="Fueling - Overheat Enrichment" type="2D" userlevel="4" address="C7178">
+		<scaling units="Degrees F" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Enable At or Above</data>
+		</table>
+		<description>Extra fuel when coolant is hot and the throttle is well open. Coolant temperature that enables it.</description>
+	</table>
+
+	<table name="Overheat Enrichment Coolant Activation (Off)" category="Fueling - Overheat Enrichment" type="2D" userlevel="4" address="C717C">
+		<scaling units="Degrees F" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Disable Below</data>
+		</table>
+		<description>Extra fuel when coolant is hot and the throttle is well open. Coolant temperature below which it is disabled.</description>
+	</table>
+
+	<table name="Overheat Enrichment Amount (Hot)" category="Fueling - Overheat Enrichment" type="2D" userlevel="4" address="C7190">
+		<scaling units="Added Fuel (%)" toexpr="x*100" frexpr="x/100" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Base Amount</data>
+		</table>
+		<description>Extra fuel when coolant is hot and the throttle is well open. Amount once enabled.</description>
+	</table>
+
+	<table name="Overheat Enrichment Amount (Very Hot)" category="Fueling - Overheat Enrichment" type="2D" userlevel="4" address="C718C">
+		<scaling units="Added Fuel (%)" toexpr="x*100" frexpr="x/100" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>High Amount</data>
+		</table>
+		<description>Extra fuel when coolant is hot and the throttle is well open. Amount after coolant reaches the step up temperature.</description>
+	</table>
+
+	<table name="Overheat Enrichment Coolant Step" category="Fueling - Overheat Enrichment" type="2D" userlevel="4" address="C7194">
+		<scaling units="Degrees F" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="2">
+			<data>Step Up At or Above</data>
+			<data>Return to Base Below</data>
+		</table>
+		<description>Extra fuel when coolant is hot and the throttle is well open. Coolant temperature at which it steps from the base amount to the high amount.</description>
+	</table>
+
+	<table name="Overheat Enrichment Minimum Throttle" category="Fueling - Overheat Enrichment" type="2D" userlevel="4" address="C8014">
+		<scaling units="Throttle Angle (degrees)" toexpr="x*0.001907348633" frexpr="x/0.001907348633" format="%.1f" inc="1" storagetype="uint16" endian="big"/>
+		<table name="Engine Speed" type="Y Axis" elements="16" address="C7FD4">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Extra fuel when coolant is hot and the throttle is well open. Throttle opening needed.</description>
+	</table>
+
+	<table name="Overheat Enrichment Minimum Load" category="Fueling - Overheat Enrichment" type="3D" userlevel="4" address="C9488">
+		<scaling units="Engine Load (g/rev)" toexpr="x*0.000061035156" frexpr="x/0.000061035156" format="%.2f" inc="0.1" storagetype="uint16" endian="big"/>
+		<table name="Unconfirmed Input" type="X Axis" elements="2" address="C9478">
+			<scaling units="Unconfirmed Input" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<table name="Engine Speed" type="Y Axis" elements="2" address="C9480">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Manual transmission. Load that counts as hard use for overheat enrichment. All zero on the stock ROM, so any load counts.</description>
+	</table>
+
+	<table name="Timing Compensation During CL to OL Transition" category="Ignition Timing - Compensation" type="3D" userlevel="4" address="CA844">
+		<scaling units="Timing (degrees)" toexpr="(x*0.3515625)-45" frexpr="(x+45)/0.3515625" format="%.1f" inc="0.5" storagetype="uint8"/>
+		<table name="Engine Speed" type="X Axis" elements="7" address="CA818">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<table name="Engine Load" type="Y Axis" elements="4" address="CA834">
+			<scaling units="Engine Load (g/rev)" toexpr="x" frexpr="x" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Timing removed while the ECU waits to switch from closed loop to open loop fueling. It returns slowly afterward, so it can look like unexplained low timing early in a pull. It has little or no effect when the closed loop delay is zero.</description>
+	</table>
+
+	<table name="Timing Compensation During CL to OL Transition (Apply Rate)" category="Ignition Timing - Compensation" type="2D" userlevel="4" address="C9824">
+		<scaling units="Degrees per 8 ms" toexpr="x" frexpr="x" format="%.3f" inc="0.01" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Applied</data>
+		</table>
+		<description>How fast the closed loop to open loop timing change is applied. The 8 ms step comes from the newer ECUs and was not confirmed here.</description>
+	</table>
+
+	<table name="Timing Compensation During CL to OL Transition (Return Rate)" category="Ignition Timing - Compensation" type="2D" userlevel="4" address="C9828">
+		<scaling units="Degrees per 8 ms" toexpr="x" frexpr="x" format="%.3f" inc="0.01" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Returned</data>
+		</table>
+		<description>How fast the closed loop to open loop timing change is returned. The 8 ms step comes from the newer ECUs and was not confirmed here.</description>
+	</table>
+
+	<table name="Timing Compensation (Overrun)" category="Ignition Timing - Compensation" type="2D" userlevel="4" address="C9AAC">
+		<scaling units="Timing (degrees)" toexpr="(x*0.3515625)-45" frexpr="(x+45)/0.3515625" format="%.1f" inc="0.5" storagetype="uint8"/>
+		<table name="Coolant" type="Y Axis" elements="16" address="C984C">
+			<scaling units="Coolant (F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Timing change tied to decel fuel cut, by coolant temperature. Softer values may smooth coming on and off throttle.</description>
+	</table>
+
+	<table name="Timing Compensation (Overrun) RPM Delta" category="Ignition Timing - Compensation" type="2D" userlevel="4" address="C9628">
+		<scaling units="RPM Change" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Value</data>
+		</table>
+		<description>How fast rpm must be falling for the overrun timing change to apply.</description>
+	</table>
+
+	<table name="Overrun Fueling RPM Resume Threshold" category="Fueling - OverRun" type="2D" userlevel="4" address="C8100">
+		<scaling units="RPM" toexpr="x*0.1953125" frexpr="x/0.1953125" format="%.0f" inc="50" storagetype="uint16" endian="big"/>
+		<table name="Coolant" type="Y Axis" elements="16" address="C7470">
+			<scaling units="Coolant (F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>RPM at which fuel returns while coasting, by coolant temperature. Raising it a little can help stop stalls or dips when coming to a stop. Keep it above idle speed.</description>
+	</table>
+
+	<table name="A/F Correction #1 Max Addition" category="Fueling - AF Correction / Learning" type="2D" userlevel="4" address="C76C0">
+		<scaling units="Multiplier" toexpr="x*0.0078125" frexpr="x/0.0078125" format="%.3f" inc="0.01" storagetype="uint8"/>
+		<table name="A/F Sensor Resistance" type="Y Axis" elements="9" address="C769C">
+			<scaling units="A/F Sensor Resistance" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Most fuel that short-term correction can add, as a multiplier (1.10 = +10%), by oxygen sensor element resistance. A cold sensor has a high resistance.</description>
+	</table>
+
+	<table name="A/F Correction #1 Max Subtraction" category="Fueling - AF Correction / Learning" type="2D" userlevel="4" address="C7690">
+		<scaling units="Multiplier" toexpr="x*0.0078125" frexpr="x/0.0078125" format="%.3f" inc="0.01" storagetype="uint8"/>
+		<table name="A/F Sensor Resistance" type="Y Axis" elements="9" address="C766C">
+			<scaling units="A/F Sensor Resistance" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Most fuel that short-term correction can remove, as a multiplier (0.95 = -5%), by oxygen sensor element resistance.</description>
+	</table>
+
+	<table name="Low Pulse Width Fuel Injector Compensation" category="Fueling - Injectors" type="2D" userlevel="4" address="C7850">
+		<scaling units="Pulse Width Multiplier" toexpr="x*0.0078125" frexpr="x/0.0078125" format="%.3f" inc="0.01" storagetype="uint8"/>
+		<table name="Injector Pulse Width" type="Y Axis" elements="8" address="C7830">
+			<scaling units="Injector Pulse Width (microseconds)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Corrects very short injector pulses, where injectors flow less evenly. 1.05 = 5% more pulse width. Review this when fitting larger injectors.</description>
+	</table>
+
+	<table name="Post Cranking Airflow Initial Reference" category="Fueling - Cranking" type="2D" userlevel="4" address="C26F4">
+		<scaling units="Mass Airflow (g/s)" toexpr="x*0.004577636719" frexpr="x/0.004577636719" format="%.2f" inc="0.1" storagetype="uint16" endian="big"/>
+		<table name="Coolant" type="Y Axis" elements="16" address="C26B4">
+			<scaling units="Coolant (F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Airflow the ECU assumes for a moment after starting, before the MAF reading is trusted, by coolant temperature.</description>
+	</table>
+
+	<table name="Cam Parking RPM Window" category="Variable Valve Timing (AVCS)" type="2D" userlevel="4" address="CDA74">
+		<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="4">
+			<data>Disable Below</data>
+			<data>Enable Above</data>
+			<data>Enable Below</data>
+			<data>Disable Above</data>
+		</table>
+		<description>Engine speed window in which the oil control valves are parked at a warm, stopped idle. It is also when the ECU learns the cam zero position, so do not disable parking completely.</description>
+	</table>
+
+	<table name="Cam Parking Coolant Window" category="Variable Valve Timing (AVCS)" type="2D" userlevel="4" address="CDA84">
+		<scaling units="Degrees F" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="2">
+			<data>Park Above</data>
+			<data>Park At or Below</data>
+		</table>
+		<description>Coolant window for parking the cams at idle. The lower value also starts the warm-up timer. It is also when the ECU learns the cam zero position, so do not disable parking completely.</description>
+	</table>
+
+	<table name="Cam Parking Maximum Vehicle Speed" category="Variable Valve Timing (AVCS)" type="2D" userlevel="4" address="CDA8C">
+		<scaling units="km/h" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Park Below</data>
+		</table>
+		<description>Vehicle speed below which the cams can be parked at idle. It is also when the ECU learns the cam zero position, so do not disable parking completely.</description>
+	</table>
+
+	<table name="Cam Parking Minimum Run Time" category="Variable Valve Timing (AVCS)" type="2D" userlevel="4" address="CDA4A">
+		<scaling units="Seconds" toexpr="x*0.008" frexpr="x/0.008" format="%.2f" inc="0.5" storagetype="uint16" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Minimum Run Time</data>
+		</table>
+		<description>Engine run time needed before the cams can be parked.</description>
+	</table>
+
+	<table name="Cam Control Coolant Limits" category="Variable Valve Timing (AVCS)" type="2D" userlevel="4" address="CDA90">
+		<scaling units="Degrees F" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="4">
+			<data>Disable Below</data>
+			<data>Enable Above</data>
+			<data>Enable Below</data>
+			<data>Disable Above</data>
+		</table>
+		<description>Coolant extremes outside which cam control is blocked and the cams are parked.</description>
+	</table>
+
+	<table name="Cam Control RPM Limits" category="Variable Valve Timing (AVCS)" type="2D" userlevel="4" address="CDA64">
+		<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="4">
+			<data>Disable Below</data>
+			<data>Enable Above</data>
+			<data>Enable Below</data>
+			<data>Disable Above</data>
+		</table>
+		<description>Engine speed extremes outside which cam control is blocked and the cams are parked.</description>
+	</table>
+
+	<table name="Cam Control RPM Activation" category="Variable Valve Timing (AVCS)" type="2D" userlevel="4" address="CDB3C">
+		<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>RPM Reference</data>
+		</table>
+		<description>Engine speed that activates closed-loop cam control even when the cam target is near zero.</description>
+	</table>
+
+	<table name="Cam Control Minimum Coolant (Air Temp at Start)" category="Variable Valve Timing (AVCS)" type="2D" userlevel="4" address="CDC78">
+		<scaling units="Coolant (Degrees F)" toexpr="(x*1.125)-40" frexpr="(x+40)/1.125" format="%.0f" inc="1" storagetype="uint8"/>
+		<table name="Intake Air Temperature at Start" type="Y Axis" elements="16" address="CDC38">
+			<scaling units="Intake Air Temperature at Start (F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Coolant temperature needed before closed-loop cam control runs, by intake air temperature at engine start.</description>
+	</table>
+
+	<table name="Idle Speed Stability A" address="CC334">
+		<table name="Idle Speed Error" address="CC2D4" elements="17"/>
+		<table name="Engine Speed Delta" address="CC318" elements="7"/>
+		<description>Idle correction by rpm error and how fast rpm is changing. It adds torque when idle drops and removes it when idle is high. Too strong a correction can make idle hunt.</description>
+	</table>
+
+	<table name="Cluster Display Fuel Consumption Correction" category="Fueling - Injectors" type="2D" userlevel="4" address="C1428">
+		<scaling units="cc per second" toexpr="x" frexpr="x" format="%.3f" inc="0.1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Injector Flow</data>
+		</table>
+		<description>Injector flow the ECU uses to work out fuel use for the dash display (MPG), in cc per second. It does not affect fueling. Stock 8.75 = 525 cc/min. After an injector change, multiply the current value by new injector size / old injector size. If the dash reads higher MPG than you measure at the pump, raise this value.</description>
+	</table>
+
+	<table name="Tau Fast Rising Load (ECT)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C7B9E">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Coolant Temperature" type="Y Axis" elements="16" address="C7470">
+			<scaling units="Coolant Temperature (Degrees F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Quick correction when load changes. Multiplier for the fuel change when load rises, by coolant temperature. Raise it if the engine goes lean on tip-in, lower it if it goes rich. Formula: Fast fuel change = Base Amount x ECT x Load. Example: a 10% Base Amount x 2.27 (factory value at 104 F) = 22.7% more fuel, with the other multipliers at 1.</description>
+	</table>
+
+	<table name="Tau Fast Rising Load (Load)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C7C7C">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Engine Load" type="Y Axis" elements="11" address="C7C50">
+			<scaling units="Engine Load (g/rev)" toexpr="x" frexpr="x" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Quick correction when load changes. Multiplier when load rises, by current load. Raise it if the engine goes lean on tip-in, lower it if it goes rich. Formula: Fast fuel change = Base Amount x ECT x Load. Example: a 10% Base Amount x 0.62 (factory value at 0.6 g/rev) = 6.2% more fuel, with the other multipliers at 1.</description>
+	</table>
+
+	<table name="Tau Fast Falling Load (ECT)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C7BBE">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Coolant Temperature" type="Y Axis" elements="16" address="C7470">
+			<scaling units="Coolant Temperature (Degrees F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Quick correction when load changes. Multiplier for the fuel change when load falls, by coolant temperature. It removes fuel when you lift. Raise it if the mixture goes rich on lift, lower it if it goes lean. Formula: Fast fuel change = Base Amount x ECT x Load x High RPM (after a hard lift). Example: a 10% Base Amount x 1.45 (factory value at 104 F) = 14.5% less fuel, with the other multipliers at 1.</description>
+	</table>
+
+	<table name="Tau Fast Falling Load High RPM (RPM)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C75FC">
+		<scaling units="Multiplier" toexpr="x*0.1953125" frexpr="x/0.1953125" format="%.2f" inc="0.05" storagetype="uint8"/>
+		<table name="Engine Speed" type="Y Axis" elements="10" address="C75D4">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Quick correction when load changes. Extra multiplier after a hard lift at high rpm. Formula: Fast fuel change = Base Amount x ECT x Load x High RPM (after a hard lift). Example: a 10% Base Amount x 0.98 (factory value at 5600 rpm) = 9.8% less fuel, with the other multipliers at 1.</description>
+	</table>
+
+	<table name="Tau Fast Base Amount (Load Change)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C7C34">
+		<scaling units="Fuel Change (%)" toexpr="(x*0.048828125)-1600" frexpr="(x+1600)/0.048828125" format="%.1f" inc="1" storagetype="uint16" endian="big"/>
+		<table name="Load Change" type="Y Axis" elements="13" address="C7C00">
+			<scaling units="Load Change (g/rev)" toexpr="x" frexpr="x" format="%.3f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Quick correction when load changes. Base fuel change by how much load changed over two cylinder firings. Positive adds fuel, negative removes it. The other Fast tables multiply it. Formula: Fast fuel change = this table x ECT x Load. Falling load also uses High RPM after a hard lift. Example: a load rise of 0.04 g/rev gives 19.8% here (factory). With an ECT multiplier of 1.5 and the others at 1, that is 29.7% more fuel.</description>
+	</table>
+
+	<table name="Tau Fast Minimum Load Change (RPM)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C7CF8">
+		<scaling units="Load Change (g/rev)" toexpr="x*0.000061035156" frexpr="x/0.000061035156" format="%.3f" inc="0.001" storagetype="uint16" endian="big"/>
+		<table name="Engine Speed" type="Y Axis" elements="8" address="C7CD8">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Quick correction when load changes. Load changes smaller than this are ignored, by rpm. Keeps sensor noise from triggering it. Example: at 2000 rpm the factory value ignores any change smaller than 0.010 g/rev.</description>
+	</table>
+
+	<table name="Tau Slow Falling Load High RPM (RPM)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C7630">
+		<scaling units="Multiplier" toexpr="x*0.1953125" frexpr="x/0.1953125" format="%.2f" inc="0.05" storagetype="uint8"/>
+		<table name="Engine Speed" type="Y Axis" elements="10" address="C7608">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Longer correction that follows a slower average of load. Extra multiplier after a hard lift at high rpm. Formula: Slow fuel change = load difference in g/rev x Gain x ECT x High RPM (after a hard lift). Example: load 0.1 g/rev below its average x 0.0312 (gain) x 7.5 (factory ECT value at 104 F) x 9.96 (factory value here at 5600 rpm) = 23.3% less fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau After Start Multiplier (ECT)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C7D08">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Coolant Temperature" type="Y Axis" elements="16" address="C74B0">
+			<scaling units="Coolant Temperature (Degrees F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Multiplies the whole transient correction just after starting, by coolant temperature. It fades back to 1. Rising load only: when fuel is being removed the ECU uses 1. Formula: total Tau fuel change = (Fast + Slow) x (After Start Multiplier + After Start Cold Adder). Example: right after a start at 32 F, factory values give 2 + 0 = 2, so 5% added fuel becomes 10%. Capped at 8.</description>
+	</table>
+
+	<table name="Tau After Start Cold Adder (ECT)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C7D28">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Coolant Temperature" type="Y Axis" elements="16" address="C74B0">
+			<scaling units="Coolant Temperature (Degrees F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Added to Tau After Start Multiplier on a cold engine, by coolant temperature. It fades to 0. Rising load only. Formula: total Tau fuel change = (Fast + Slow) x (After Start Multiplier + After Start Cold Adder). Example: right after a start at 32 F, factory values give 2 + 0 = 2, so 5% added fuel becomes 10%. Capped at 8.</description>
+	</table>
+
+	<table name="Tau Slow Rising Load Gain" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C6E54">
+		<scaling units="Gain" toexpr="x" frexpr="x" format="%.4f" inc="0.001" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Value</data>
+		</table>
+		<description>Longer correction that follows a slower average of load. Overall gain when load rises. Scales every Slow Rising table at once. 0 turns it off. Formula: Slow fuel change = load difference in g/rev x Gain x ECT/Load. Example: load 0.1 g/rev above its average x 0.1 (factory gain) x 4.8 (factory ECT/Load value at 104 F) = 4.8% more fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Slow Falling Load Gain" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C6E58">
+		<scaling units="Gain" toexpr="x" frexpr="x" format="%.4f" inc="0.001" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Value</data>
+		</table>
+		<description>Longer correction that follows a slower average of load. Overall gain when load falls. Scales every Slow Falling table at once. 0 turns it off. Formula: Slow fuel change = load difference in g/rev x Gain x ECT x High RPM (after a hard lift). Example: load 0.1 g/rev below its average x 0.0312 (factory gain) x 7.5 (factory ECT value at 104 F) = 2.3% less fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Start Delay (Driving)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C6CE0">
+		<scaling units="Seconds" toexpr="x*0.008" frexpr="x/0.008" format="%.2f" inc="0.1" storagetype="uint16" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Value</data>
+		</table>
+		<description>Time after starting before transient fueling begins, if the throttle has been touched or a gear selected.</description>
+	</table>
+
+	<table name="Tau Start Delay (Idling)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C6CE2">
+		<scaling units="Seconds" toexpr="x*0.008" frexpr="x/0.008" format="%.2f" inc="0.1" storagetype="uint16" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Value</data>
+		</table>
+		<description>Time after starting before transient fueling begins, if the car is left idling.</description>
+	</table>
+
+	<!-- Added 2026-12-29: tables the 2006 definition has that A2WC521N lacked -->
+
+	<table name="Ignition Dwell" address="CD70C">
+		<table name="Engine Speed" address="CD6B8"/>
+		<table name="Battery Volts" address="CD6F8"/>
+	</table>
+
+	<table name="Front AF Sensor Smoothing Table" address="CD7CC">
+		<table name="Smoothed MAF" address="CD7AC"/>
+		<table name="Engine Load" address="CD7BC"/>
+	</table>
+
+	<table name="Hotstart Enrichment Decay Delay" address="C6D0A"/>
+
+	<table name="Hotstart Enrichment Decay Step" address="C7170"/>
+
+	<table name="Initial Hotstart Enrichment (High)" address="C7160"/>
+
+	<table name="Hotstart High Enrichment Activation Threshold (Coolant Temperature)" address="C7150"/>
+
+	<table name="Hotstart High Enrichment Activation Threshold (Intake Air Temperature)" address="C7158"/>
+
+	<table name="Initial Hotstart Enrichment (Low)" address="C7164"/>
+
+	<table name="Hotstart Low Enrichment Activation Threshold (Coolant Temperature)" address="C7154"/>
+
+	<table name="Hotstart Low Enrichment Activation Threshold (Minimum Intake Air Temperature)" address="C715C"/>
+
+	<table name="Maximum Non-Idle Hotstart Enrichment (Post Delay)" address="C716C"/>
+
+	<table name="Hotstart Maximum Non-Idle Enrichment Delay" address="C6D0E"/>
+
+	<table name="Hotstart Minimum Enrichment Limit Runtime" address="C6D0C"/>
+
+	<table name="Hotstart Minimum Enrichment (During Delay and Runtime)" address="C7168"/>
+
+	<!-- Added 2026-12-29: updated help text for tables inherited from A2WC521N -->
+
+	<table name="Timing Compensation B (IAT)" address="C9D94">
+		<table name="Intake Temperature" address="c9d54"/>
+		<description>This is the change in total ignition timing based on intake temperature when the knock signal is clear, the IAM is greater than the 'Timing Compensation B (IAT) IAM Activation' threshold, conditions are present where the knock sensor would be most accurate, and other factors. If a knock event occurs when this timing compensation is active, the ECU will ramp the compensation back to zero. Note: Even if this table has no compensation, compensation may still be added if the IAM is less than 1.0 and greater than the IAM activation threshold (see 'Timing Compensation B (IAT) Max Additive'). NOTE: On this ECU it is only applied while Hard Accel Enrichment is active, which on a stock manual car means 3rd, 4th and 5th gear between 2,000 and 3,400 rpm.</description>
+	</table>
+
+	<table name="Idle Speed Target A" address="CB3A0">
+		<table name="Coolant Temperature" address="cadcc"/>
+		<description>Manual transmission. Idle speed target just after a start, by coolant temperature. The normal settled idle is Target C.</description>
+	</table>
+
+	<table name="Idle Speed Target B" address="CB3E0">
+		<table name="Coolant Temperature" address="cadcc"/>
+		<description>Manual transmission. Idle speed target just after a start with a very hot engine, by coolant temperature.</description>
+	</table>
+
+	<table name="Idle Speed Target C" address="CB420">
+		<table name="Coolant Temperature" address="cadcc"/>
+		<description>Manual transmission. Normal settled idle speed target, by coolant temperature. Change this one for everyday warm idle, and keep A and B similar to avoid jumps between them.</description>
+	</table>
+
+	<table name="AF 3 Correction Limits" address="2DF2C">
+		<description>Highest and lowest correction allowed from the rear oxygen sensor (A/F #3).</description>
+	</table>
+
+	<table name="AF 3 CL Target Compensation Limits" address="2C91C">
+		<description>Highest and lowest change the rear oxygen sensor (A/F #3) can make to the closed loop target.</description>
+	</table>
+
+	<table name="Tau Input A Falling Load Activation" address="C7BDE">
+		<table name="Coolant Temperature" address="c7470"/>
+		<description>Same role as Tau Slow Falling Load on the newer cars. Longer correction that follows a slower average of load. Multiplier for the fuel change when load falls, by coolant temperature. It removes fuel when you lift. Raise it if the mixture goes rich on lift, lower it if it goes lean. Formula: Slow fuel change = load difference in g/rev x Gain x ECT x High RPM (after a hard lift). Example: load 0.1 g/rev below its average x 0.0312 (gain) x 7.5 (factory value at 104 F) = 2.3% less fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Input A Rising Load Activation" address="C9110">
+		<table name="Coolant Temperature" address="c7470"/>
+		<table name="Engine Load" address="c9104"/>
+		<description>Same role as Tau Slow Rising Load on the newer cars. Longer correction that follows a slower average of load. Multiplier for the fuel change when load rises, by coolant temperature and load. Raise it if the engine goes lean on tip-in, lower it if it goes rich. Formula: Slow fuel change = load difference in g/rev x Gain x ECT/Load. Example: load 0.1 g/rev above its average x 0.1 (gain) x 4.8 (factory value at 104 F and 0.7 g/rev) = 4.8% more fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Input B Activation (Engine Load)" address="C7CC0">
+		<table name="Engine Load" address="c7c94"/>
+		<description>Same role as Tau Fast Falling Load on the newer cars. Quick correction when load changes. Multiplier when load falls, by current load. It removes fuel when you lift. Raise it if the mixture goes rich on lift, lower it if it goes lean. Formula: Fast fuel change = Base Amount x ECT x Load x High RPM (after a hard lift). Example: a 10% Base Amount x 0.75 (factory value at 0.6 g/rev) = 7.5% less fuel, with the other multipliers at 1.</description>
+	</table>
+
+</rom>

@@ -1,0 +1,1624 @@
+<rom>
+	<romid>
+		<xmlid>EZ1GB10H</xmlid>
+		<internalidaddress>2004</internalidaddress>
+		<internalidstring>EZ1GB10H</internalidstring>
+		<ecuid>6E12148007</ecuid>
+		<make>Subaru</make>
+		<market>USDM</market>
+		<model>Impreza</model>
+		<submodel>2.5i</submodel>
+		<transmission>AT</transmission>
+		<year>10</year>
+		<flashmethod>subarucan</flashmethod>
+		<memmodel>SH7058</memmodel>
+		<checksummodule>subarudbw</checksummodule>
+	</romid>
+
+	<include>32BITBASE</include>
+
+	<!-- 2010 USDM Impreza 2.5i automatic (non-turbo EJ253), ROM EZ1GB10H. Made 2026-12-29 from the public EZ1GB10H definition plus tables matched by machine code. Requires 32BITBASE. UNTESTED ON CAR. -->
+
+	<table name="Manifold Pressure Sensor Scaling_" address="d1520">
+	</table>
+
+	<table name="Manifold Pressure Sensor Limits (CEL)" address="d14ec">
+	</table>
+
+	<table name="Manifold Pressure Sensor CEL Delays" address="c39a3">
+	</table>
+
+	<table name="Primary Open Loop Fueling A" address="c9df8">
+		<table name="Engine Load" address="c9da4" elements="11"/>
+		<table name="Engine Speed" address="c9dd0" elements="10"/>
+	</table>
+
+	<table name="Primary Open Loop Fueling B" address="c9ec8">
+		<table name="Engine Load" address="c9e68" elements="11"/>
+		<table name="Engine Speed" address="c9e94" elements="13"/>
+	</table>
+
+	<table name="Minimum Active Primary Open Loop Enrichment" address="c70b0">
+	</table>
+
+	<table name="Front Oxygen Sensor Scaling" address="d1a4c">
+		<table name="Front Oxygen Sensor" address="d1a18"/>
+	</table>
+
+	<table name="Front Oxygen Sensor Rich Limit" address="1f36c">
+	</table>
+
+	<table name="Front Oxygen Sensor Compensation (Atm. Pressure)" address="c2734">
+		<table name="Atmospheric Pressure" address="c2724"/>
+	</table>
+
+	<table name="CL Fueling Target Compensation A (Load)" address="ca6ec">
+		<table name="Engine Load" address="ca674"/>
+		<table name="Engine Speed" address="ca6a0" elements="19"/>
+		<description>Small shift of the closed loop fueling target by load and rpm. This is the automatic transmission table used in low lift. B is the matching table for high lift.</description>
+	</table>
+
+	<table name="CL Fueling Target Compensation B (Load)" address="cab24">
+		<table name="Engine Load" address="caaac"/>
+		<table name="Engine Speed" address="caad8" elements="19"/>
+		<description>Small shift of the closed loop fueling target by load and rpm. This is the automatic transmission table used in high lift. A is the matching table for low lift.</description>
+	</table>
+
+	<table name="CL Fueling Target Compensation C (Load)" address="caf5c">
+		<table name="Engine Load" address="caee4"/>
+		<table name="Engine Speed" address="caf10" elements="19"/>
+		<description>Small shift of the closed loop fueling target by load and rpm. This is the automatic transmission table used in low lift. D is the matching table for high lift.</description>
+	</table>
+
+	<table name="CL Fueling Target Compensation D (Load)" address="cb394">
+		<table name="Engine Load" address="cb31c"/>
+		<table name="Engine Speed" address="cb348" elements="19"/>
+		<description>Small shift of the closed loop fueling target by load and rpm. This is the automatic transmission table used in high lift. C is the matching table for low lift.</description>
+	</table>
+
+	<table name="CL Fueling Target Compensation (ECT)" address="ca614">
+		<table name="Coolant Temperature" address="c73fc"/>
+		<table name="Engine Load" address="ca608"/>
+	</table>
+
+	<table name="CL Fueling Target Compensation (ECT) Disable" address="c6f04">
+		<description>Coolant temperature at or above which the coolant-based closed loop target compensation stops.</description>
+	</table>
+
+	<table name="CL to OL Delay A (Atm. Pressure)" address="c8ca4">
+		<table name="Atmospheric Pressure" address="c8c88"/>
+	</table>
+
+	<table name="CL to OL Delay B (Atm. Pressure)" address="c8cd0">
+		<table name="Atmospheric Pressure" address="c8cb4"/>
+	</table>
+
+	<table name="CL to OL Transition with Delay (Accelerator)" address="c7a08">
+		<table name="Engine Speed" address="c79c8"/>
+	</table>
+
+	<table name="CL to OL Transition with Delay Throttle Hysteresis" address="c70b4">
+	</table>
+
+	<table name="CL to OL Transition with Delay (Base Pulse Width)" address="c8c68">
+		<table name="Engine Speed" address="c8c28"/>
+	</table>
+
+	<table name="CL to OL Transition with Delay BPW Hysteresis" address="c70b8">
+	</table>
+
+	<table name="CL Delay Minimum (ECT)" address="c70bc">
+	</table>
+
+	<table name="CL Delay Maximum Engine Speed A" address="c70c8">
+	</table>
+
+	<table name="CL Delay Maximum Engine Speed B" address="c70c4">
+	</table>
+
+	<table name="CL Delay Engine Speed B Counter Threshold" address="c6c4e">
+	</table>
+
+	<table name="CL Delay Maximum (Throttle) A" address="c70c0">
+	</table>
+
+	<table name="CL Delay Throttle A Counter Threshold" address="c6c4c">
+	</table>
+
+	<table name="CL Delay Maximum (Throttle) B (ECT)" address="c7a18">
+		<table name="Coolant Temperature" address="c73fc"/>
+	</table>
+
+	<table name="Injector Latency_" address="ca430">
+		<table name="Battery Output" address="ca410"/>
+		<table name="Manifold Pressure" address="ca424"/>
+	</table>
+
+	<table name="Injector Flow Scaling" address="c6dc0">
+	</table>
+
+	<table name="Per Injector Pulse Width Compensation A" address="c9fe0">
+		<table name="Last Calculated Base Pulse Width" address="c9fa4" elements="8"/>
+		<table name="Engine Speed" address="c9fc4" elements="7"/>
+	</table>
+
+	<table name="Per Injector Pulse Width Compensation B" address="ca054">
+		<table name="Last Calculated Base Pulse Width" address="ca018" elements="8"/>
+		<table name="Engine Speed" address="ca038" elements="7"/>
+	</table>
+
+	<table name="Per Injector Pulse Width Compensation C" address="ca0c8">
+		<table name="Last Calculated Base Pulse Width" address="ca08c" elements="8"/>
+		<table name="Engine Speed" address="ca0ac" elements="7"/>
+	</table>
+
+	<table name="Per Injector Pulse Width Compensation D" address="ca13c">
+		<table name="Last Calculated Base Pulse Width" address="ca100" elements="8"/>
+		<table name="Engine Speed" address="ca120" elements="7"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width A (ECT)" address="c7d36">
+		<table name="Coolant Temperature" address="c73fc"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width B (ECT)" address="c7d56">
+		<table name="Coolant Temperature" address="c73fc"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width C (ECT)" address="c7d76">
+		<table name="Coolant Temperature" address="c73fc"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width D (ECT)" address="c7d96">
+		<table name="Coolant Temperature" address="c73fc"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width E (ECT)" address="c7db6">
+		<table name="Coolant Temperature" address="c73fc"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width F (ECT)" address="c7dd6">
+		<table name="Coolant Temperature" address="c73fc"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width G (ECT)" address="c7df6">
+		<table name="Coolant Temperature" address="c73fc"/>
+	</table>
+
+	<table name="Cranking Fuel IPW Compensation A (RPM)" address="c98c4">
+		<table name="Engine Speed" address="c9894"/>
+		<table name="Coolant Temperature" address="c98a8"/>
+	</table>
+
+	<table name="Cranking Fuel IPW Compensation B (RPM)" address="c9988">
+		<table name="Engine Speed" address="c9950"/>
+		<table name="Coolant Temperature" address="c9964" elements="9"/>
+	</table>
+
+	<table name="Cranking Fuel IPW Compensation (MAP)" address="c75f4">
+		<table name="Manifold Pressure" address="c75cc"/>
+	</table>
+
+	<table name="Cranking Fuel IPW Compensation (Accelerator)" address="c7618">
+		<table name="Accelerator Pedal Angle" address="c7600"/>
+	</table>
+
+	<table name="Cranking Fuel IPW Compensation (IAT)" address="c7634">
+		<table name="Intake Temperature" address="c7620"/>
+	</table>
+
+	<table name="Throttle Tip-in Enrichment A" address="c9264">
+		<table name="Throttle Angle Change" address="c921c"/>
+	</table>
+
+	<table name="Throttle Tip-in Enrichment B" address="c92d0">
+		<table name="Throttle Angle Change" address="c9288"/>
+	</table>
+
+	<table name="Minimum Tip-in Enrichment Activation" address="c7290">
+	</table>
+
+	<table name="Minimum Tip-in Enrichment Activation (Throttle)" address="c728c">
+	</table>
+
+	<table name="Tip-in Enrichment Compensation (RPM)" address="c7bcc">
+		<table name="Engine Speed" address="c7ba8"/>
+	</table>
+
+	<table name="Tip-in Enrichment Compensation (MRP)" address="c7bfc">
+		<table name="Manifold Pressure" address="c7bd8"/>
+	</table>
+
+	<table name="Tip-in Enrichment Compensation A (ECT)" address="c7c05">
+		<table name="Coolant Temperature" address="c73fc"/>
+	</table>
+
+	<table name="Tip-in Enrichment Compensation B (ECT)" address="c92f4">
+		<table name="Coolant Temperature" address="c73fc"/>
+	</table>
+
+	<table name="Tip-in Enrichment Compensation C (ECT)" address="c9314">
+		<table name="Coolant Temperature" address="c73fc"/>
+	</table>
+
+	<table name="Tip-in Enrichment Compensation D (ECT)" address="c9354">
+		<table name="Coolant Temperature" address="c743c"/>
+	</table>
+
+	<table name="Tip-in Enrichment Compensation D (ECT) Activation" address="c7294">
+	</table>
+
+	<table name="Tip-in Enrichment Disable Applied Counter Threshold A (ECT)" address="c7c15">
+		<table name="Coolant Temperature" address="c73fc"/>
+	</table>
+
+	<table name="Tip-in Enrichment Disable Applied Counter Threshold B (ECT)" address="c7c25">
+		<table name="Coolant Temperature" address="c73fc"/>
+	</table>
+
+	<table name="Tip-in Enrichment Applied Counter Reset" address="c6bfd">
+	</table>
+
+	<table name="Tip-in Enrichment Disable Throttle Cumulative Threshold A (ECT)" address="c9374">
+		<table name="Coolant Temperature" address="c73fc"/>
+	</table>
+
+	<table name="Tip-in Enrichment Disable Throttle Cumulative Threshold B (ECT)" address="c9394">
+		<table name="Coolant Temperature" address="c73fc"/>
+	</table>
+
+	<table name="Tip-in Throttle Cumulative Reset" address="c6bfe">
+	</table>
+
+	<table name="A/F Learning #1 Limits" address="c6fa8">
+	</table>
+
+	<table name="A/F Learning #1 Airflow Ranges" address="c6fc8">
+	</table>
+
+	<table name="MAF Limit (Maximum)" address="c2350">
+	</table>
+
+	<table name="MAF Sensor Scaling" address="d1958">
+		<table name="MAF sensor" address="d1898" elements="48"/>
+	</table>
+
+	<table name="Engine Load Limit (Maximum)" address="1e484">
+	</table>
+
+	<table name="Engine Load Compensation Cruise (MP)" address="c2d20">
+		<table name="Manifold Pressure" address="c2cc4"/>
+		<table name="Engine Speed" address="c2cf0"/>
+	</table>
+
+	<table name="Engine Load Compensation Non-Cruise (MP)" address="c2e00">
+		<table name="Manifold Pressure" address="c2da4"/>
+		<table name="Engine Speed" address="c2dd0"/>
+	</table>
+
+	<table name="Base Timing Low Lift Cruise" category="Ignition Timing - Advance" type="3D" userlevel="4" address="CDE48" scaling="BaseIgnitionTiming(degreesBTDC)1">
+		<table name="Engine Load" type="X Axis" elements="14" address="CDDC4" scaling="g/rev"/>
+		<table name="Engine Speed" type="Y Axis" elements="19" address="CDDFC" scaling="RPM"/>
+		<description>Base ignition timing by load and rpm while the intake valves are in low lift. The ECU leaves low lift by 3,200 rpm at the latest, so cells well above that are rarely used. Final timing = this map + knock correction advance + the temperature and other corrections. The public definition calls this map Base Timing Primary Cruise.</description>
+	</table>
+
+	<table name="Base Timing High Lift Cruise" category="Ignition Timing - Advance" type="3D" userlevel="4" address="CE168" scaling="BaseIgnitionTiming(degreesBTDC)1">
+		<table name="Engine Load" type="X Axis" elements="14" address="CE0E4" scaling="g/rev"/>
+		<table name="Engine Speed" type="Y Axis" elements="19" address="CE11C" scaling="RPM"/>
+		<description>Base ignition timing by load and rpm while the intake valves are in high lift. This is the map used at high rpm and full throttle. From 4,400 rpm up the factory values equal the low lift map. Final timing = this map + knock correction advance + the temperature and other corrections. The public definition calls this map Base Timing Reference Cruise (AVCS related), but this engine has no AVCS.</description>
+	</table>
+
+	<table name="Base Timing Low Lift Non-Cruise" category="Ignition Timing - Advance" type="3D" userlevel="4" address="CDFD8" scaling="BaseIgnitionTiming(degreesBTDC)1">
+		<table name="Engine Load" type="X Axis" elements="14" address="CDF54" scaling="g/rev"/>
+		<table name="Engine Speed" type="Y Axis" elements="19" address="CDF8C" scaling="RPM"/>
+		<description>Base ignition timing by load and rpm while the intake valves are in low lift. The ECU leaves low lift by 3,200 rpm at the latest, so cells well above that are rarely used. Final timing = this map + knock correction advance + the temperature and other corrections. The public definition calls this map Base Timing Primary Non-Cruise.</description>
+	</table>
+
+	<table name="Base Timing High Lift Non-Cruise" category="Ignition Timing - Advance" type="3D" userlevel="4" address="CE2F8" scaling="BaseIgnitionTiming(degreesBTDC)1">
+		<table name="Engine Load" type="X Axis" elements="14" address="CE274" scaling="g/rev"/>
+		<table name="Engine Speed" type="Y Axis" elements="19" address="CE2AC" scaling="RPM"/>
+		<description>Base ignition timing by load and rpm while the intake valves are in high lift. This is the map used at high rpm and full throttle. From 4,400 rpm up the factory values equal the low lift map. Final timing = this map + knock correction advance + the temperature and other corrections. The public definition calls this map Base Timing Reference Non-Cruise (AVCS related), but this engine has no AVCS.</description>
+	</table>
+
+	<table name="Base Timing Idle (In-Gear)(Above Speed Threshold)_" address="cdd9c">
+		<table name="Engine Speed" address="cdd64"/>
+		<table name="Coolant Temperature" address="cdd8c" scaling="DegreesF"/>
+	</table>
+
+	<table name="Base Timing Idle (In-Gear)(Below Speed Threshold)" address="cca5e">
+		<table name="Engine Speed" address="cc8e0"/>
+	</table>
+
+	<table name="Base Timing Idle (Neutral)" address="ccabc">
+		<table name="Engine Speed" address="cca98"/>
+	</table>
+
+	<table name="Base Timing Idle Vehicle Speed Threshold" address="cc54c">
+	</table>
+
+	<table name="Knock Correction Advance Max Low Lift" category="Ignition Timing - Advance" type="3D" userlevel="4" address="CEB18" scaling="MaximumKnockCorrectionTimingAdvance(degrees)">
+		<table name="Engine Load" type="X Axis" elements="14" address="CEA94" scaling="g/rev"/>
+		<table name="Engine Speed" type="Y Axis" elements="19" address="CEACC" scaling="RPM"/>
+		<description>Most timing the knock system may add on top of base timing while the intake valves are in low lift. The amount used is scaled by the advance multiplier. The public definition calls this the cruise map, but the ECU picks it by valve lift.</description>
+	</table>
+
+	<table name="Knock Correction Advance Max High Lift" category="Ignition Timing - Advance" type="3D" userlevel="4" address="CECA8" scaling="MaximumKnockCorrectionTimingAdvance(degrees)">
+		<table name="Engine Load" type="X Axis" elements="14" address="CEC24" scaling="g/rev"/>
+		<table name="Engine Speed" type="Y Axis" elements="19" address="CEC5C" scaling="RPM"/>
+		<description>Most timing the knock system may add on top of base timing while the intake valves are in high lift. This is the one used at full throttle and high rpm. The amount used is scaled by the advance multiplier. The public definition calls this the non-cruise map, but the ECU picks it by valve lift.</description>
+	</table>
+
+	<table name="Timing Compensation (IAT)" address="ccbf8">
+		<table name="Intake Temperature" address="ccbb8"/>
+	</table>
+
+	<table name="Timing Compensation (IAT) Activation" address="ce454">
+		<table name="Engine Speed" address="ce404" elements="16"/>
+		<table name="Engine Load" address="ce444" elements="4"/>
+	</table>
+
+	<table name="Timing Compensation A (ECT)" address="ccb75">
+		<table name="Coolant Temperature" address="cc860"/>
+		<description>Timing added or removed by coolant temperature while the intake valves are in low lift. Each lift has two tables, picked by an operating mode flag. B is the other low lift table.</description>
+	</table>
+
+	<table name="Timing Compensation B (ECT)" address="ccb85">
+		<table name="Coolant Temperature" address="cc860"/>
+		<description>Timing added or removed by coolant temperature while the intake valves are in low lift. Each lift has two tables, picked by an operating mode flag. A is the other low lift table.</description>
+	</table>
+
+	<table name="Timing Compensation C (ECT)" address="ccb95">
+		<table name="Coolant Temperature" address="cc860"/>
+		<description>Timing added or removed by coolant temperature while the intake valves are in high lift. Each lift has two tables, picked by an operating mode flag. D is the other high lift table.</description>
+	</table>
+
+	<table name="Timing Compensation D (ECT)" address="ccba5">
+		<table name="Coolant Temperature" address="cc860"/>
+		<description>Timing added or removed by coolant temperature while the intake valves are in high lift. Each lift has two tables, picked by an operating mode flag. C is the other high lift table.</description>
+	</table>
+
+	<table name="Timing Compensation Per Cylinder A" address="ce808">
+		<table name="Engine Speed" address="ce7b4"/>
+		<table name="Engine Load" address="ce7ec" elements="7"/>
+	</table>
+
+	<table name="Timing Compensation Per Cylinder B" address="ce8c0">
+		<table name="Engine Speed" address="ce86c"/>
+		<table name="Engine Load" address="ce8a4" elements="7"/>
+	</table>
+
+	<table name="Timing Compensation Per Cylinder C" address="ce978">
+		<table name="Engine Speed" address="ce924"/>
+		<table name="Engine Load" address="ce95c" elements="7"/>
+	</table>
+
+	<table name="Timing Compensation Per Cylinder D" address="cea30">
+		<table name="Engine Speed" address="ce9dc"/>
+		<table name="Engine Load" address="cea14" elements="7"/>
+	</table>
+
+	<table name="Timing Comp Minimum Load (Per Cylinder)" address="cc768">
+	</table>
+
+	<table name="Timing Comp Maximum RPM (Per Cylinder)" address="cc764">
+	</table>
+
+	<table name="Timing Comp Minimum Coolant Temp (Per Cylinder)" address="cc76c">
+	</table>
+
+	<table name="Feedback Correction Range (RPM)" address="cc774">
+	</table>
+
+	<table name="Feedback Correction Minimum Load_" address="cd2c0">
+		<table name="Engine Speed" address="cd2b0"/>
+	</table>
+
+	<table name="Feedback Correction Retard Value_" address="cdc60">
+		<table name="Engine Speed" address="cdc2c"/>
+	</table>
+
+	<table name="Feedback Correction Retard Limit" address="cc788">
+		<description>Most timing that feedback knock correction (FBKC) can remove at once.</description>
+	</table>
+
+	<table name="Feedback Correction Negative Advance Value" address="cc78c">
+	</table>
+
+	<table name="Feedback Correction Negative Advance Delay_" address="cd2fc">
+		<table name="Engine Speed" address="cd2c8"/>
+	</table>
+
+	<table name="Fine Correction Range (RPM)" address="cc840">
+	</table>
+
+	<table name="Fine Correction Range (Load)" address="cc850">
+	</table>
+
+	<table name="Fine Correction Rows (RPM)_" address="cc7e8">
+	</table>
+
+	<table name="Fine Correction Columns (Load)_" address="cc808">
+	</table>
+
+	<table name="Fine Correction Retard Value_" address="cdcc8">
+		<table name="Engine Speed" address="cdc94"/>
+	</table>
+
+	<table name="Fine Correction Retard Limit" address="cc834">
+		<description>Most timing that fine knock learning may remove.</description>
+	</table>
+
+	<table name="Fine Correction Advance Value" address="cc830">
+	</table>
+
+	<table name="Fine Correction Advance Limit" address="cc82c">
+	</table>
+
+	<table name="Fine Correction Advance Delay" address="cc460">
+	</table>
+
+	<table name="Rough Correction Range (RPM)" address="cc7a4">
+	</table>
+
+	<table name="Rough Correction Range (Load)" address="cc7b4">
+	</table>
+
+	<table name="Rough Correction Learning Delay (Increasing)_" address="cd340">
+		<table name="Engine Speed" address="cd318"/>
+	</table>
+
+	<table name="Advance Multiplier (Initial)" address="cc7c8">
+	</table>
+
+	<table name="Advance Multiplier Step Value" address="cc7cc">
+	</table>
+
+	<table name="Requested Torque (Accelerator Pedal) SI-DRIVE Sport" address="ddefc">
+		<table name="Accelerator Pedal Angle" address="dde68" elements="17"/>
+		<table name="Engine Speed" address="ddeac" elements="20"/>
+	</table>
+
+	<table name="Requested Torque (Accelerator Pedal) SI-DRIVE Sport Sharp" address="de238">
+		<table name="Accelerator Pedal Angle" address="de1a4" elements="17"/>
+		<table name="Engine Speed" address="de1e8" elements="20"/>
+	</table>
+
+	<table name="Requested Torque (Accelerator Pedal) SI-DRIVE Intelligent" address="de574">
+		<table name="Accelerator Pedal Angle" address="de4e0" elements="17"/>
+		<table name="Engine Speed" address="de524" elements="20"/>
+	</table>
+
+	<table name="Target Throttle Plate Position Cruise (Requested Torque Ratio)" address="dcd98">
+		<table name="'Requested Torque (Accelerator Pedal)' to 'Requested Torque Base (RPM)'" address="dccd8" elements="28"/>
+		<table name="Engine Speed" address="dcd48" elements="20"/>
+	</table>
+
+	<table name="Target Throttle Plate Position Non-Cruise (Requested Torque Ratio)" address="dd2b8">
+		<table name="'Requested Torque (Accelerator Pedal)' to 'Requested Torque Base (RPM)'" address="dd1f8" elements="28"/>
+		<table name="Engine Speed" address="dd268" elements="20"/>
+	</table>
+
+	<table name="Target Throttle Plate Position Maximum (Requested Torque Ratio)" address="dd7d8">
+		<table name="'Requested Torque (Accelerator Pedal)' to 'Requested Torque Base (RPM)'" address="dd718" elements="28"/>
+		<table name="Engine Speed" address="dd788" elements="20"/>
+	</table>
+
+	<table name="Rev Limit (Fuel Cut)" address="c7318">
+		<description>Fuel is cut above the first rpm and comes back below the second.</description>
+	</table>
+
+	<table name="Rev Limit Fuel Resume (MP)" address="c7320">
+	</table>
+
+	<table name="Speed Limiting Enable (Fuel Cut)" address="c7364">
+	</table>
+
+	<table name="Speed Limiting Disable (Fuel Cut)" address="c736c">
+	</table>
+
+	<table name="Speed Limiting A (Throttle) SI-DRIVE Sport/Sport Sharp" address="dc648">
+	</table>
+
+	<table name="Speed Limiting B (Throttle) SI-DRIVE Sport/Sport Sharp" address="dc660">
+	</table>
+
+	<table name="Speed Limiting A (Throttle) SI-DRIVE Intelligent" address="dc654">
+	</table>
+
+	<table name="Intake Temp Sensor Scaling" address="d16b0">
+		<table name="Intake Temp Sensor" address="d1638"/>
+	</table>
+
+	<table name="Coolant Temp Sensor Scaling" address="d15c8">
+		<table name="Coolant Temp Sensor" address="d1558"/>
+	</table>
+
+	<table name="Radiator Fan Modes A (ECT)" address="d1cf0">
+	</table>
+
+	<table name="Radiator Fan Modes B (ECT)" address="d1d00">
+	</table>
+
+	<table name="Radiator Fan Modes (Veh. Speed)" address="d1d10">
+	</table>
+
+	<table name="Idle Speed Target A" address="cfa18">
+		<table name="Coolant Temperature" address="cf47c"/>
+		<description>Idle speed target by coolant temperature just after a start. Automatic transmission table.</description>
+	</table>
+
+	<table name="Idle Speed Target B" address="cfa58">
+		<table name="Coolant Temperature" address="cf47c"/>
+		<description>Idle speed target by coolant temperature after a start, second start mode. The condition that picks A or B was not traced. Automatic transmission table.</description>
+	</table>
+
+	<table name="Idle Speed Target C" address="cfb38">
+		<table name="Coolant Temperature" address="cf47c"/>
+		<description>Idle speed target by coolant temperature for idle mode 6, which was not traced. Automatic transmission table. The settled idle table is Idle Speed Target Settled.</description>
+	</table>
+
+	<table name="Idle Speed Target D" address="cfaf8">
+		<table name="Coolant Temperature" address="cf47c"/>
+		<description>Idle speed target by coolant temperature for idle mode 5, which was not traced. Automatic transmission table. The settled idle table is Idle Speed Target Settled.</description>
+	</table>
+
+	<table name="Force Pass Readiness Monitors_" address="87090"/>
+
+	<table name="(P0000) PASS CODE (NO DTC DETECTED)_" address="7bc5c"/>
+
+	<table name="(P0000) PASS CODE (NO DTC DETECTED)" address="7bc5b"/>
+
+	<table name="(P0026) OSV SOLENOID VALVE CIRCUIT RANGE/PERF B1" address="7bcad"/>
+
+	<table name="(P0028) OSV SOLENOID VALVE CIRCUIT RANGE/PERF B2" address="7bcaa"/>
+
+	<table name="(P0030) FRONT O2 SENSOR RANGE/PERF" address="7bc80"/>
+
+	<table name="(P0031) FRONT O2 SENSOR LOW INPUT" address="7bc6a"/>
+
+	<table name="(P0032) FRONT O2 SENSOR HIGH INPUT" address="7bc68"/>
+
+	<table name="(P0037) REAR O2 SENSOR LOW INPUT" address="7bc69"/>
+
+	<table name="(P0038) REAR O2 SENSOR HIGH INPUT" address="7bc67"/>
+
+	<table name="(P0068) MAP SENSOR RANGE/PERF" address="7bc7b"/>
+
+	<table name="(P0076) INTAKE VALVE CIRCUIT LOW (BANK 1)" address="7bcaf"/>
+
+	<table name="(P0077) INTAKE VALVE CONTROL HIGH (BANK 1)" address="7bcae"/>
+
+	<table name="(P0082) INTAKE VALVE CONTROL LOW (BANK 2)" address="7bcac"/>
+
+	<table name="(P0083) INTAKE VALVE CONTROL HIGH (BANK 2)" address="7bcab"/>
+
+	<table name="(P0101) MAF SENSOR RANGE/PERF" address="7bc7c"/>
+
+	<table name="(P0102) MAF SENSOR LOW INPUT" address="7bc19"/>
+
+	<table name="(P0103) MAF SENSOR HIGH INPUT" address="7bc1a"/>
+
+	<table name="(P0107) MAP SENSOR LOW INPUT" address="7bc6b"/>
+
+	<table name="(P0108) MAP SENSOR HIGH INPUT" address="7bc6c"/>
+
+	<table name="(P0111) IAT SENSOR RANGE/PERF" address="7bc66"/>
+
+	<table name="(P0112) IAT SENSOR LOW INPUT" address="7bc64"/>
+
+	<table name="(P0113) IAT SENSOR HIGH INPUT" address="7bc65"/>
+
+	<table name="(P0117) COOLANT TEMP SENSOR LOW INPUT" address="7bc22"/>
+
+	<table name="(P0118) COOLANT TEMP SENSOR HIGH INPUT" address="7bc23"/>
+
+	<table name="(P0122) TPS A LOW INPUT" address="7bc20"/>
+
+	<table name="(P0123) TPS A HIGH INPUT" address="7bc21"/>
+
+	<table name="(P0125) INSUFFICIENT COOLANT TEMP (FUELING)" address="7bc25"/>
+
+	<table name="(P0126) INSUFFICIENT COOLANT TEMP (OPERATION)" address="7bcb9"/>
+
+	<table name="(P0128) THERMOSTAT MALFUNCTION" address="7bc71"/>
+
+	<table name="(P0131) FRONT O2 SENSOR LOW INPUT" address="7bc5e"/>
+
+	<table name="(P0132) FRONT O2 SENSOR HIGH INPUT" address="7bc60"/>
+
+	<table name="(P0133) FRONT O2 SENSOR SLOW RESPONSE" address="7bc48"/>
+
+	<table name="(P0134) FRONT O2 SENSOR NO ACTIVITY" address="7bc7e"/>
+
+	<table name="(P0137) REAR O2 SENSOR LOW VOLTAGE" address="7bc5d"/>
+
+	<table name="(P0138) REAR O2 SENSOR HIGH VOLTAGE" address="7bc62"/>
+
+	<table name="(P0139) REAR O2 SENSOR SLOW RESPONSE" address="7bc49"/>
+
+	<table name="(P0140) REAR O2 SENSOR NO ACTIVITY" address="7bccc"/>
+
+	<table name="(P0171) SYSTEM TOO LEAN" address="7bc52"/>
+
+	<table name="(P0172) SYSTEM TOO RICH" address="7bc53"/>
+
+	<table name="(P0181) FUEL TEMP SENSOR A RANGE/PERF" address="7bc31"/>
+
+	<table name="(P0182) FUEL TEMP SENSOR A LOW INPUT" address="7bc2f"/>
+
+	<table name="(P0183) FUEL TEMP SENSOR A HIGH INPUT" address="7bc30"/>
+
+	<table name="(P0196) OIL TEMP SENSOR RANGE/PERF" address="7bcb0"/>
+
+	<table name="(P0197) OIL TEMP SENSOR LOW" address="7bca6"/>
+
+	<table name="(P0198) OIL TEMP SENSOR HIGH" address="7bcb1"/>
+
+	<table name="(P0222) TPS B LOW INPUT" address="7bc88"/>
+
+	<table name="(P0223) TPS B HIGH INPUT" address="7bc89"/>
+
+	<table name="(P0301) MISFIRE CYLINDER 1" address="7bc54"/>
+
+	<table name="(P0302) MISFIRE CYLINDER 2" address="7bc55"/>
+
+	<table name="(P0303) MISFIRE CYLINDER 3" address="7bc56"/>
+
+	<table name="(P0304) MISFIRE CYLINDER 4" address="7bc57"/>
+
+	<table name="(P0327) KNOCK SENSOR 1 LOW INPUT" address="7bc1e"/>
+
+	<table name="(P0328) KNOCK SENSOR 1 HIGH INPUT" address="7bc1f"/>
+
+	<table name="(P0335) CRANKSHAFT POS. SENSOR A MALFUNCTION" address="7bc14"/>
+
+	<table name="(P0336) CRANKSHAFT POS. SENSOR A RANGE/PERF" address="7bc15"/>
+
+	<table name="(P0340) CAMSHAFT POS. SENSOR A MALFUNCTION" address="7bc17"/>
+
+	<table name="(P0341) CAMSHAFT POS. SENSOR A RANGE/PERF" address="7bc16"/>
+
+	<table name="(P0400) EGR FLOW" address="7bc51"/>
+
+	<table name="(P0420) CAT EFFICIENCY BELOW THRESHOLD" address="7bc4e"/>
+
+	<table name="(P0442) EVAP LEAK DETECTED (SMALL)" address="7bc4f"/>
+
+	<table name="(P0447) EVAP VENT CONTROL CIRCUIT OPEN" address="7bc46"/>
+
+	<table name="(P0448) EVAP VENT CONTROL CIRCUIT SHORTED" address="7bc47"/>
+
+	<table name="(P0451) EVAP PRESSURE SENSOR RANGE/PERF" address="7bc2d"/>
+
+	<table name="(P0452) EVAP PRESSURE SENSOR LOW INPUT" address="7bc2b"/>
+
+	<table name="(P0453) EVAP PRESSURE SENSOR HIGH INPUT" address="7bc2c"/>
+
+	<table name="(P0456) EVAP LEAK DETECTED (VERY SMALL)" address="7bc50"/>
+
+	<table name="(P0457) EVAP LEAK DETECTED (FUEL CAP)" address="7bc5a"/>
+
+	<table name="(P0458) EVAP PURGE VALVE CIRCUIT LOW" address="7bc43"/>
+
+	<table name="(P0459) EVAP PURGE VALVE CIRCUIT HIGH" address="7bc44"/>
+
+	<table name="(P0461) FUEL LEVEL SENSOR RANGE/PERF" address="7bc28"/>
+
+	<table name="(P0462) FUEL LEVEL SENSOR LOW INPUT" address="7bc26"/>
+
+	<table name="(P0463) FUEL LEVEL SENSOR HIGH INPUT" address="7bc27"/>
+
+	<table name="(P0464) FUEL LEVEL SENSOR INTERMITTENT" address="7bc24"/>
+
+	<table name="(P0500) VEHICLE SPEED SENSOR A" address="7bc1b"/>
+
+	<table name="(P0506) IDLE CONTROL RPM LOWER THAN EXPECTED" address="7bc3b"/>
+
+	<table name="(P0507) IDLE CONTROL RPM HIGH THAN EXPECTED" address="7bc3c"/>
+
+	<table name="(P0512) STARTER REQUEST CIRCUIT" address="7bc2a"/>
+
+	<table name="(P0604) CONTROL MODULE RAM ERROR" address="7bc18"/>
+
+	<table name="(P0605) CONTROL MODULE ROM ERROR" address="7bc9d"/>
+
+	<table name="(P0607) CONTROL MODULE PERFORMANCE" address="7bc90"/>
+
+	<table name="(P0638) THROTTLE ACTUATOR RANGE/PERF" address="7bc8f"/>
+
+	<table name="(P0700) TRANSMISSION CONTROL SYSTEM" address="7bca9"/>
+
+	<table name="(P0851) NEUTRAL SWITCH INPUT LOW" address="7bc2e"/>
+
+	<table name="(P0852) NEUTRAL SWITCH INPUT HIGH" address="7bc32"/>
+
+	<table name="(P1152) FRONT O2 SENSOR RANGE/PERF LOW B1 S1" address="7bc4a"/>
+
+	<table name="(P1153) FRONT O2 SENSOR RANGE/PERF HIGH B1 S1" address="7bc4b"/>
+
+	<table name="(P1160) ABNORMAL RETURN SPRING" address="7bc8a"/>
+
+	<table name="(P1400) FUEL TANK PRESSURE SOL. LOW" address="7bc41"/>
+
+	<table name="(P1420) FUEL TANK PRESSURE SOL. HIGH INPUT" address="7bc42"/>
+
+	<table name="(P1443) VENT CONTROL SOLENOID FUNCTION PROBLEM" address="7bc45"/>
+
+	<table name="(P1491) PCV (BLOWBY) FUNCTION PROBLEM" address="7bc72"/>
+
+	<table name="(P1492) EGR SOLENOID SIGNAL 1 MALFUNCTION (LOW)" address="7bc33"/>
+
+	<table name="(P1493) EGR SOLENOID SIGNAL 1 MALFUNCTION (HIGH)" address="7bc34"/>
+
+	<table name="(P1494) EGR SOLENOID SIGNAL 2 MALFUNCTION (LOW)" address="7bc35"/>
+
+	<table name="(P1495) EGR SOLENOID SIGNAL 2 MALFUNCTION (HIGH)" address="7bc36"/>
+
+	<table name="(P1496) EGR SIGNAL 3 CIRCUIT LOW" address="7bc37"/>
+
+	<table name="(P1497) EGR SOLENOID SIGNAL 3 MALFUNCTION (HIGH)" address="7bc38"/>
+
+	<table name="(P1498) EGR SIGNAL 4 CIRCUIT LOW" address="7bc39"/>
+
+	<table name="(P1499) EGR SIGNAL 4 CIRCUIT HIGH" address="7bc3a"/>
+
+	<table name="(P1519) IMRC STUCK CLOSED" address="7bcde"/>
+
+	<table name="(P1520) IMRC CIRCUIT MALFUNCTION" address="7bcdd"/>
+
+	<table name="(P1560) BACK-UP VOLTAGE MALFUNCTION" address="7bc73"/>
+
+	<table name="(P1602) CONTROL MODULE PROGRAMMING ERROR" address="7bcce"/>
+
+	<table name="(P1616) SBDS INTERACTIVE CODES" address="7bcdc"/>
+
+	<table name="(P2096) POST CATALYST TOO LEAN B1" address="7bc8e"/>
+
+	<table name="(P2097) POST CATALYST TOO RICH B1" address="7bc97"/>
+
+	<table name="(P2101) THROTTLE ACTUATOR CIRCUIT RANGE/PERF" address="7bc8d"/>
+
+	<table name="(P2102) THROTTLE ACTUATOR CIRCUIT LOW" address="7bc8b"/>
+
+	<table name="(P2103) THROTTLE ACTUATOR CIRCUIT HIGH" address="7bc8c"/>
+
+	<table name="(P2109) TPS A MINIMUM STOP PERF" address="7bc87"/>
+
+	<table name="(P2122) TPS D CIRCUIT LOW INPUT" address="7bc94"/>
+
+	<table name="(P2123) TPS D CIRCUIT HIGH INPUT" address="7bc95"/>
+
+	<table name="(P2127) TPS E CIRCUIT LOW INPUT" address="7bc92"/>
+
+	<table name="(P2128) TPS E CIRCUIT HIGH INPUT" address="7bc93"/>
+
+	<table name="(P2135) TPS A/B VOLTAGE" address="7bc96"/>
+
+	<table name="(P2138) TPS D/E VOLTAGE" address="7bc91"/>
+
+	<table name="(P2227) BARO. PRESSURE CIRCUIT RANGE/PERF" address="7bcb8"/>
+
+	<table name="(P2228) BARO. PRESSURE CIRCUIT LOW INPUT" address="7bcbb"/>
+
+	<table name="(P2229) BARO. PRESSURE CIRCUIT HIGH INPUT" address="7bcba"/>
+
+	<table name="(U0073) CAN COMMUNICATION BUS A OFF" address="7bcea"/>
+
+	<table name="(U0101) CAN LOST COMMUNICATION WITH TCM" address="7bce7"/>
+
+	<table name="(U0122) CAN LOST COMMUNICATION WITH VDC" address="7bce9"/>
+
+	<table name="(U0140) CAN LOST COMMUNICATION WITH BIU" address="7bce5"/>
+
+	<table name="(U0402) CAN INVALID DATA RECEIVED FROM TCM" address="7bce6"/>
+
+	<table name="(U0416) CAN INVALID DATA RECEIVED FROM VDC" address="7bce8"/>
+
+	<table name="(U0422) CAN INVALID DATA RECEIVED FROM BIU" address="7bce4"/>
+
+	<table name="Ignition Dwell" address="d1bc0">
+		<table name="Engine Speed" address="d1b78" elements="13"/>
+		<table name="Battery Volts" address="d1bac"/>
+		<description>Coil charge time by rpm and battery voltage. The milliseconds assume a 4 microsecond ECU clock, which was not confirmed. Too much overheats coils and ignitors. Too little gives weak spark. Leave stock unless the coils are changed.</description>
+	</table>
+
+	<table name="Overrun Fueling RPM Resume Threshold" address="c93d4">
+		<table name="Coolant Temperature" address="c73fc"/>
+		<description>RPM at which fuel returns while coasting, by coolant temperature. Raising it a little can help stop stalls or dips when coming to a stop. Keep it above idle speed.</description>
+	</table>
+
+	<table name="Overrun Enrich RPM Delta Activation" address="c7284">
+		<description>How fast rpm must be falling for the extra fuel shot when fuel returns after decel cut.</description>
+	</table>
+
+	<table name="Overrun initial injector enrichment (pulsewidth)" address="c7288">
+		<description>Size of the extra fuel shot when fuel returns after decel cut. Too much feels like a bump, too little like a stumble. Scale it down when fitting larger injectors.</description>
+	</table>
+
+	<table name="Overrun Fueling Cut Counter RPM Threshold A" address="C72F4" category="ALPHA OverRun Fueling" type="2D" level="1" scaling="RPM">
+		<description>These counters determine the RPM count before injectors cut off during overrun.</description>
+		<table name="RPM" type="Static Y Axis" elements="1">
+			<data>Low</data>
+		</table>
+	</table>
+
+	<table name="Overrun Fueling Cut Counter RPM Threshold B" address="C72FC" category="ALPHA OverRun Fueling" type="2D" level="1" scaling="RPM">
+		<description>These counters determine the RPM count before injectors cut off during overrun.</description>
+		<table name="RPM" type="Static Y Axis" elements="1">
+			<data>Med</data>
+		</table>
+	</table>
+
+	<table name="Overrun Fueling Cut Counter RPM Threshold C" address="C7304" category="ALPHA OverRun Fueling" type="2D" level="1" scaling="RPM">
+		<description>These counters determine the RPM count before injectors cut off during overrun.</description>
+		<table name="RPM" type="Static Y Axis" elements="1">
+			<data>High</data>
+		</table>
+	</table>
+
+	<table name="Idle Airflow Min Target Decel Adder (RPM)" address="cf980">
+		<table name="Engine Speed" address="cf940"/>
+	</table>
+
+	<table name="Idle Speed Stability A" address="d0820">
+		<table name="Idle Speed Error" address="d07c0" elements="17"/>
+		<table name="Engine Speed Delta" address="d0804" elements="7"/>
+		<description>Idle torque correction by rpm error and how fast rpm is changing. It adds torque when idle drops and removes it when idle is high. Too strong a correction can make idle hunt.</description>
+	</table>
+
+	<table name="Idle Airflow Min Target Decel Adder Active Veh Speed A" address="cf04c">
+		<description>Vehicle speed above which the decel idle air adder is active.</description>
+	</table>
+
+	<table name="Idle Airflow Min Target Decel Initial Idle Min Airflow A" address="cf054">
+		<description>Lowest idle airflow allowed for a short time on returning to idle.</description>
+	</table>
+
+	<table name="Idle Airflow Min Target Decel Initial Idle Activation Max Mode Counter" address="ceeec">
+		<description>A delay counter used by the idle airflow code.</description>
+	</table>
+
+	<table name="Idle Airflow Min Target Decel Ramping Adder Decreasing" address="cf078">
+		<description>How quickly the decel idle air adder is removed.</description>
+	</table>
+
+	<table name="Idle Airflow Min Target Decel Ramping Adder Increasing" address="cf07c">
+		<description>How quickly the decel idle air adder is added.</description>
+	</table>
+
+	<table name="AF 3 CL Target Compensation Limits" address="2e8cc"/>
+
+	<table name="AF 3 Correction Limits" address="30164"/>
+
+	<table name="AF 3 Learning Limits" address="30998" category="ALPHA AF 3 (Rear O2 Sensor)" type="2D" level="1" scaling="A/FLearning#1Limits(%)">
+		<description>These limits determine the maximum AF #3 Learning (Rear O2 Sensor Feedback) applied during closed loop fueling. By setting them to zero you can disable the effect of the rear O2 sensor on closed loop fueling.</description>
+		<table name="X" type="Static X Axis" elements="2">
+			<data>High</data>
+			<data>Low</data>
+		</table>
+	</table>
+
+	<table name="Surge Retard Gear 1" category="Ignition Timing - Tip-in Surge Retard" type="2D" userlevel="4" address="CCE0C">
+		<scaling units="Timing (degrees)" toexpr="(x*0.3515625)-45" frexpr="(x+45)/0.3515625" format="%.1f" inc="0.5" storagetype="uint8"/>
+		<table name="Torque Demand Rise Rate" type="Y Axis" elements="8" address="CCDEC">
+			<scaling units="Torque Demand Rise Rate" toexpr="x" frexpr="x" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Timing removed in this gear to calm driveline jerk when the car surges on and off the throttle. All zero from the factory.</description>
+	</table>
+
+	<table name="Surge Retard Gear 2" category="Ignition Timing - Tip-in Surge Retard" type="2D" userlevel="4" address="CCE5C">
+		<scaling units="Timing (degrees)" toexpr="(x*0.3515625)-45" frexpr="(x+45)/0.3515625" format="%.1f" inc="0.5" storagetype="uint8"/>
+		<table name="Torque Demand Rise Rate" type="Y Axis" elements="8" address="CCE3C">
+			<scaling units="Torque Demand Rise Rate" toexpr="x" frexpr="x" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Timing removed in this gear to calm driveline jerk when the car surges on and off the throttle. All zero from the factory.</description>
+	</table>
+
+	<table name="Surge Retard Gear 3" category="Ignition Timing - Tip-in Surge Retard" type="2D" userlevel="4" address="CCEAC">
+		<scaling units="Timing (degrees)" toexpr="(x*0.3515625)-45" frexpr="(x+45)/0.3515625" format="%.1f" inc="0.5" storagetype="uint8"/>
+		<table name="Torque Demand Rise Rate" type="Y Axis" elements="8" address="CCE8C">
+			<scaling units="Torque Demand Rise Rate" toexpr="x" frexpr="x" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Timing removed in this gear to calm driveline jerk when the car surges on and off the throttle. The factory removes up to 20 degrees.</description>
+	</table>
+
+	<table name="Surge Retard Gear 4" category="Ignition Timing - Tip-in Surge Retard" type="2D" userlevel="4" address="CCEFC">
+		<scaling units="Timing (degrees)" toexpr="(x*0.3515625)-45" frexpr="(x+45)/0.3515625" format="%.1f" inc="0.5" storagetype="uint8"/>
+		<table name="Torque Demand Rise Rate" type="Y Axis" elements="8" address="CCEDC">
+			<scaling units="Torque Demand Rise Rate" toexpr="x" frexpr="x" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Timing removed in this gear to calm driveline jerk when the car surges on and off the throttle. The factory removes up to 20 degrees.</description>
+	</table>
+
+	<table name="Surge Retard Gear 5" category="Ignition Timing - Tip-in Surge Retard" type="2D" userlevel="4" address="CCF4C">
+		<scaling units="Timing (degrees)" toexpr="(x*0.3515625)-45" frexpr="(x+45)/0.3515625" format="%.1f" inc="0.5" storagetype="uint8"/>
+		<table name="Torque Demand Rise Rate" type="Y Axis" elements="8" address="CCF2C">
+			<scaling units="Torque Demand Rise Rate" toexpr="x" frexpr="x" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Timing removed in this gear to calm driveline jerk when the car surges on and off the throttle. All zero from the factory.</description>
+	</table>
+
+	<table name="Surge Retard Multiplier (ECT)" category="Ignition Timing - Tip-in Surge Retard" type="2D" userlevel="4" address="CCFCC">
+		<scaling units="Multiplier" toexpr="x*0.0078125" frexpr="x/0.0078125" format="%.2f" inc="0.05" storagetype="uint8"/>
+		<table name="Coolant" type="Y Axis" elements="16" address="CC860">
+			<scaling units="Coolant (F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Scales the Surge Retard tables by coolant temperature.</description>
+	</table>
+
+	<table name="Shift Retard (Transmission Request)" category="Ignition Timing - Automatic Shift Retard" type="2D" userlevel="4" address="CCDA0">
+		<scaling units="Timing (degrees)" toexpr="(x*0.3515625)-45" frexpr="(x+45)/0.3515625" format="%.1f" inc="0.5" storagetype="uint8"/>
+		<table name="Requested Torque Reduction" type="Y Axis" elements="7" address="CCD84">
+			<scaling units="Requested Torque Reduction (%)" toexpr="x" frexpr="x" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Timing removed during a shift when the transmission computer asks for less torque, by size of the request. Less retard gives firmer, harsher shifts and more clutch load in the transmission. This pull is not knock.</description>
+	</table>
+
+	<table name="Shift Retard Release Rate" category="Ignition Timing - Automatic Shift Retard" type="2D" userlevel="4" address="CCDDC">
+		<scaling units="Degrees per 8 ms" toexpr="x*0.3515625" frexpr="x/0.3515625" format="%.2f" inc="0.1" storagetype="uint8"/>
+		<table name="Engine Speed" type="Y Axis" elements="13" address="CCDA8">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>How fast timing returns after a shift request ends.</description>
+	</table>
+
+	<table name="Knock Listening Window Width" category="Ignition Timing - Knock Control" type="2D" userlevel="4" address="CD7BC">
+		<scaling units="Crank Degrees" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		<table name="Engine Speed" type="Y Axis" elements="18" address="CD774">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>How long the knock listening window stays open. Reference only. Changing it can stop the ECU from hearing knock.</description>
+	</table>
+
+	<table name="A/F Correction #1 Max Substraction" category="Fueling - AF Correction / Learning" type="2D" userlevel="4" address="C783C">
+		<scaling units="Multiplier" toexpr="x*0.0078125" frexpr="x/0.0078125" format="%.3f" inc="0.01" storagetype="uint8"/>
+		<table name="A/F Sensor Resistance?" type="Y Axis" elements="9" address="C7818">
+			<scaling units="A/F Sensor Resistance?" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Most fuel that short-term correction can remove, as a multiplier (0.95 = -5%), by oxygen sensor element resistance.</description>
+	</table>
+
+	<table name="Cluster Display Fuel Consumption Correction" category="Fueling - Injectors" type="2D" userlevel="4" address="C0B48">
+		<scaling units="cc per second" toexpr="x" frexpr="x" format="%.3f" inc="0.1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Injector Flow</data>
+		</table>
+		<description>Scales the average mpg shown on the dash. It does not change fueling. Use new value = old value x (true mpg / displayed mpg) and check it after a tank or two, because the direction was worked out from code and not tested on a car.</description>
+	</table>
+
+	<table name="Injector Pulse Minimum" category="Fueling - Injectors" type="2D" userlevel="4" address="C6DBC">
+		<scaling units="microseconds" toexpr="x" frexpr="x" format="%.0f" inc="10" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Minimum IPW</data>
+		</table>
+		<description>Shortest injector pulse the ECU will normally command. If it is too long for large injectors, idle and light load run rich.</description>
+	</table>
+
+	<table name="Idle Speed Minimum (A/C On)" category="Idle Control" type="2D" userlevel="4" address="CF0A8">
+		<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="3">
+			<data>A/C Just On</data>
+			<data>A/C Steady A</data>
+			<data>A/C Steady B</data>
+		</table>
+		<description>Lowest idle target with the A/C on. A and B are selected by A/C load state.</description>
+	</table>
+
+	<table name="Idle Speed Minimum (Low Battery)" category="Idle Control" type="2D" userlevel="4" address="CF0BC">
+		<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Minimum</data>
+		</table>
+		<description>Lowest idle target when battery voltage is low (about 11.5 to 12 V).</description>
+	</table>
+
+	<table name="Idle Airflow Min Target Decel Adder (RPM) B" category="Idle Control" type="2D" userlevel="4" address="CF9E0">
+		<scaling units="Idle Airflow Target g/s" toexpr="x*0.001525879" frexpr="x/0.001525879" format="%.2f" inc="0.1" storagetype="uint16" endian="big"/>
+		<table name="Engine Speed" type="Y Axis" elements="16" address="CF9A0">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Extra idle air while coasting in gear, by rpm.</description>
+	</table>
+
+	<table name="Ignition Timing Minimum (RPM)" category="Ignition Timing - Advance" type="2D" userlevel="4" address="CC964">
+		<scaling units="Degrees BTDC" toexpr="(x*0.3515625)-20" frexpr="(x+20)/0.3515625" format="%.2f" inc="0.1" storagetype="uint8"/>
+		<table name="Engine Speed" type="Y Axis" elements="8" address="CC944">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Lowest ignition timing the ECU will command, by rpm.</description>
+	</table>
+
+	<table name="Ignition Timing Post Start" category="Ignition Timing - Advance" type="2D" userlevel="4" address="CC96C">
+		<scaling units="Ignition Timing (degrees BTDC)" toexpr="(x*0.3515625)-20" frexpr="(x+20)/0.3515625" format="%.3f" inc="0.01" storagetype="uint8"/>
+		<table name="Coolant Temperature" type="Y Axis" elements="16" address="CC860">
+			<scaling units="Coolant Temperature (Degrees F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Ignition timing just after starting, by coolant temperature.</description>
+	</table>
+
+	<table name="A/F Learning #1 Max Threshold" category="Fueling - AF Correction / Learning" type="2D" userlevel="4" address="C6FD4">
+		<scaling units="g/s" toexpr="x" frexpr="x" format="%.2f" inc="0.1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Maximum</data>
+		</table>
+		<description>Highest airflow at which long-term fuel learning can update. The lower limit is A/F Learning #1 Min Threshold.</description>
+	</table>
+
+	<table name="A/F Learning #1 Min Threshold" category="Fueling - AF Correction / Learning" type="2D" userlevel="4" address="C6FC4">
+		<scaling units="g/s" toexpr="x" frexpr="x" format="%.2f" inc="0.1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Minimum</data>
+		</table>
+		<description>Lowest airflow at which long-term fuel learning can update. The upper limit is A/F Learning #1 Max Threshold.</description>
+	</table>
+
+	<table name="Gear Determination Thresholds A" category="Miscellaneous - Thresholds" type="2D" userlevel="4" address="C24A4">
+		<scaling units="Engine Revs per Mile" toexpr="96560.6/x" frexpr="96560.6/x" format="%.0f" inc="10" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="5">
+			<data>Min 1st Gear / Max 2nd Gear</data>
+			<data>Min 2nd Gear / Max 3rd Gear</data>
+			<data>Min 3rd Gear / Max 4th Gear</data>
+			<data>Min 4th Gear / Max 5th Gear</data>
+			<data>Min 5th Gear / Max 6th Gear</data>
+		</table>
+		<description>Limits between gears used to work out the current gear, in engine revolutions per mile. Only change these if gear, final drive or tire size changes.</description>
+	</table>
+
+	<table name="Gear Determination Thresholds B" category="Miscellaneous - Thresholds" type="2D" userlevel="4" address="C24B8">
+		<scaling units="Engine Revs per Mile" toexpr="96560.6/x" frexpr="96560.6/x" format="%.0f" inc="10" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="5">
+			<data>Min 1st Gear / Max 2nd Gear</data>
+			<data>Min 2nd Gear / Max 3rd Gear</data>
+			<data>Min 3rd Gear / Max 4th Gear</data>
+			<data>Min 4th Gear / Max 5th Gear</data>
+			<data>Min 5th Gear / Max 6th Gear</data>
+		</table>
+		<description>Limits between gears used to work out the current gear, in engine revolutions per mile. Only change these if gear, final drive or tire size changes.</description>
+	</table>
+
+	<table name="Gear Determination Thresholds C" category="Miscellaneous - Thresholds" type="2D" userlevel="4" address="C24CC">
+		<scaling units="Engine Revs per Mile" toexpr="96560.6/x" frexpr="96560.6/x" format="%.0f" inc="10" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="5">
+			<data>Min 1st Gear / Max 2nd Gear</data>
+			<data>Min 2nd Gear / Max 3rd Gear</data>
+			<data>Min 3rd Gear / Max 4th Gear</data>
+			<data>Min 4th Gear / Max 5th Gear</data>
+			<data>Min 5th Gear / Max 6th Gear</data>
+		</table>
+		<description>Limits between gears used to work out the current gear, in engine revolutions per mile. Only change these if gear, final drive or tire size changes.</description>
+	</table>
+
+	<table name="Fuel Temp Sensor Scaling" address="D1820">
+		<table name="Fuel Temp Sensor" address="D17A8"/>
+	</table>
+
+	<table name="Cruise Control Speed Limit Minimum A" category="Miscellaneous - Limits" type="2D" userlevel="4" address="C1588">
+		<scaling units="Vehicle Speed (KMH)" toexpr="x" frexpr="x" format="%.2f" inc="0.1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Speed</data>
+		</table>
+		<description>Lowest speed cruise control can be set to. Keep A and B the same.</description>
+	</table>
+
+	<table name="Cruise Control Speed Limit Minimum B" category="Miscellaneous - Limits" type="2D" userlevel="4" address="C158C">
+		<scaling units="Vehicle Speed (KMH)" toexpr="x" frexpr="x" format="%.2f" inc="0.1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Speed</data>
+		</table>
+		<description>Lowest speed cruise control can be set to. Keep A and B the same.</description>
+	</table>
+
+	<table name="Cruise Control Speed Limit Maximum A" category="Miscellaneous - Limits" type="2D" userlevel="4" address="C1590">
+		<scaling units="Vehicle Speed (KMH)" toexpr="x" frexpr="x" format="%.2f" inc="0.1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Speed</data>
+		</table>
+		<description>Highest speed cruise control can be set to. Keep A and B the same.</description>
+	</table>
+
+	<table name="Cruise Control Speed Limit Maximum B" category="Miscellaneous - Limits" type="2D" userlevel="4" address="C1594">
+		<scaling units="Vehicle Speed (KMH)" toexpr="x" frexpr="x" format="%.2f" inc="0.1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Speed</data>
+		</table>
+		<description>Highest speed cruise control can be set to. Keep A and B the same.</description>
+	</table>
+
+	<table name="Timing Compensation (Overrun)" category="Ignition Timing - Compensation" type="2D" userlevel="4" address="CCD73">
+		<scaling units="Degrees BTDC" toexpr="(x*0.3515625)-45" frexpr="(x+45)/0.3515625" format="%.2f" inc="0.1" storagetype="uint8"/>
+		<table name="Coolant Temperature" type="Y Axis" elements="16" address="CC860">
+			<scaling units="Coolant Temperature (Degrees F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Timing change tied to decel fuel cut, by coolant temperature. Softer values may smooth coming on and off throttle.</description>
+	</table>
+
+	<table name="Timing Compensation (Overrun) RPM Delta" category="Ignition Timing - Compensation" type="2D" userlevel="4" address="CC630">
+		<scaling units="RPM Change" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Overrun RPM Delta</data>
+		</table>
+		<description>How fast rpm must be falling for the overrun timing change to apply.</description>
+	</table>
+
+	<table name="Hotstart High Enrichment Activation Threshold (Coolant Temperature)" category="Fueling - Hotstart" type="2D" userlevel="4" address="C70DC">
+		<scaling units="Degrees F" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Coolant Temp</data>
+		</table>
+		<description>Hotstart: extra fuel after restarting a hot engine. Coolant temperature needed for the high amount.</description>
+	</table>
+
+	<table name="Hotstart High Enrichment Activation Threshold (Intake Air Temperature)" category="Fueling - Hotstart" type="2D" userlevel="4" address="C70E0">
+		<scaling units="Degrees F" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Intake Air Temp</data>
+		</table>
+		<description>Hotstart: extra fuel after restarting a hot engine. Intake temperature needed for the high amount.</description>
+	</table>
+
+	<table name="Hotstart Low Enrichment Activation Threshold (Coolant Temperature)" category="Fueling - Hotstart" type="2D" userlevel="4" address="C70E4">
+		<scaling units="Degrees F" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Coolant Temp</data>
+		</table>
+		<description>Hotstart: extra fuel after restarting a hot engine. Coolant temperature needed for the low amount.</description>
+	</table>
+
+	<table name="Hotstart Low Enrichment Activation Threshold (Minimum Intake Air Temperature)" category="Fueling - Hotstart" type="2D" userlevel="4" address="C70E8">
+		<scaling units="Degrees F" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Intake Air Temp</data>
+		</table>
+		<description>Hotstart: extra fuel after restarting a hot engine. Intake temperature needed for the low amount.</description>
+	</table>
+
+	<table name="Hotstart Enrichment Decay Delay" category="Fueling - Hotstart" type="2D" userlevel="4" address="C6C5A">
+		<scaling units="ECU Counts" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="uint16" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Hotstart Counter Cycles</data>
+		</table>
+		<description>Hotstart: extra fuel after restarting a hot engine. Time before it starts to decay, in ECU counts.</description>
+	</table>
+
+	<table name="Hotstart Enrichment Decay Step" category="Fueling - Hotstart" type="2D" userlevel="4" address="C70F8">
+		<scaling units="Lambda Enrichment (Additive)" toexpr="x" frexpr="x" format="%.3f" inc="0.01" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Step Value</data>
+		</table>
+		<description>Hotstart: extra fuel after restarting a hot engine. Amount removed at each decay step.</description>
+	</table>
+
+	<table name="Hotstart Maximum Non-Idle Enrichment Delay" category="Fueling - Hotstart" type="2D" userlevel="4" address="C6C5E">
+		<scaling units="ECU Counts" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="uint16" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Hotstart Counter Cycles</data>
+		</table>
+		<description>Hotstart: extra fuel after restarting a hot engine. Time before the off-idle maximum applies, in ECU counts.</description>
+	</table>
+
+	<table name="Hotstart Minimum Enrichment (During Delay and Runtime)" category="Fueling - Hotstart" type="2D" userlevel="4" address="C70F4">
+		<scaling units="Lambda Enrichment (Additive)" toexpr="x" frexpr="x" format="%.3f" inc="0.01" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Hotstart Enrichment</data>
+		</table>
+		<description>Hotstart: extra fuel after restarting a hot engine. Least enrichment kept during the decay delay and the minimum enrichment run time.</description>
+	</table>
+
+	<table name="Hotstart Minimum Enrichment Limit Runtime" category="Fueling - Hotstart" type="2D" userlevel="4" address="C6C5C">
+		<scaling units="ECU Counts" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="uint16" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Hotstart Counter Cycles</data>
+		</table>
+		<description>Hotstart: extra fuel after restarting a hot engine. How long the minimum enrichment is kept, in ECU counts.</description>
+	</table>
+
+	<table name="Initial Hotstart Enrichment (High)" category="Fueling - Hotstart" type="2D" userlevel="4" address="C70EC">
+		<scaling units="Lambda Enrichment (Additive)" toexpr="x" frexpr="x" format="%.3f" inc="0.01" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Hotstart Enrichment</data>
+		</table>
+		<description>Hotstart: extra fuel after restarting a hot engine. Starting amount when both high thresholds are met.</description>
+	</table>
+
+	<table name="Initial Hotstart Enrichment (Low)" category="Fueling - Hotstart" type="2D" userlevel="4" address="C70F0">
+		<scaling units="Lambda Enrichment (Additive)" toexpr="x" frexpr="x" format="%.3f" inc="0.01" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Hotstart Enrichment</data>
+		</table>
+		<description>Hotstart: extra fuel after restarting a hot engine. Starting amount when only the low thresholds are met.</description>
+	</table>
+
+	<table name="Maximum Non-Idle Hotstart Enrichment (Post Delay)" category="Fueling - Hotstart" type="2D" userlevel="4" address="C70FC">
+		<scaling units="Lambda Enrichment (Additive)" toexpr="x" frexpr="x" format="%.3f" inc="0.01" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Hotstart Enrichment</data>
+		</table>
+		<description>Hotstart: extra fuel after restarting a hot engine. Most enrichment allowed off idle once its delay has passed.</description>
+	</table>
+
+	<table name="Low Pulse Width Fuel Injector Compensation" category="Fueling - Low PW Injector Comp" type="2D" userlevel="4" address="C7B90">
+		<scaling units="Pulse Width Multiplier" toexpr="x*0.0078125" frexpr="x/0.0078125" format="%.3f" inc="0.01" storagetype="uint8"/>
+		<table name="Injector Pulse Width" type="Y Axis" elements="8" address="C7B70">
+			<scaling units="Injector Pulse Width (microseconds)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Corrects very short injector pulses, where injectors flow less evenly. 1.10 = 10% more pulse width. Review this when fitting larger injectors. Only used below the two maximum limits.</description>
+	</table>
+
+	<table name="Low Pulse Width Fuel Injector Compensation Maximum RPM" category="Fueling - Low PW Injector Comp" type="2D" userlevel="4" address="C7244">
+		<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Engine Speed</data>
+		</table>
+		<description>The low pulse width correction only runs below this rpm. The factory value of 100 rpm is below any running speed, so the correction is effectively off.</description>
+	</table>
+
+	<table name="Low Pulse Width Fuel Injector Compensation Maximum IPW" category="Fueling - Low PW Injector Comp" type="2D" userlevel="4" address="C7248">
+		<scaling units="microseconds" toexpr="x" frexpr="x" format="%.0f" inc="10" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Maximum IPW Limit</data>
+		</table>
+		<description>Above this injector pulse width, Low Pulse Width Fuel Injector Compensation is not used.</description>
+	</table>
+
+	<table name="Idle Speed Target Settled" category="Idle Control" type="2D" userlevel="4" address="CFA98">
+		<scaling units="RPM" toexpr="x*0.1953125" frexpr="x/0.1953125" format="%.0f" inc="25" storagetype="uint16" endian="big"/>
+		<table name="Coolant Temperature" type="Y Axis" elements="16" address="CF47C">
+			<scaling units="Degrees F" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="5" storagetype="float" endian="big"/>
+		</table>
+		<description>Idle speed target by coolant temperature once the engine has settled after starting. This is the normal idle speed on the automatic. Missing from the public definition.</description>
+	</table>
+
+	<table name="AVLS High Lift Throttle Threshold (Warm)" category="Valve Lift (AVLS)" type="2D" userlevel="4" address="D2538">
+		<scaling units="Throttle Opening (%)" toexpr="x*1.190476190476" frexpr="x/1.190476190476" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Engine Speed" type="Y Axis" elements="7" address="D251C">
+			<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		</table>
+		<description>The intake valves have a low lift and a high lift setting. Normal running: above this throttle opening the ECU goes to high lift, if rpm is also above AVLS High Lift Minimum RPM (Warm). The throttle must exceed this value plus AVLS Throttle Hysteresis. Factory is 0 everywhere, so past about 1,500 rpm a throttle opening of about 5% is enough.</description>
+	</table>
+
+	<table name="AVLS High Lift Throttle Threshold (Cold)" category="Valve Lift (AVLS)" type="2D" userlevel="4" address="D2500">
+		<scaling units="Throttle Opening (%)" toexpr="x*1.190476190476" frexpr="x/1.190476190476" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Engine Speed" type="Y Axis" elements="7" address="D24E4">
+			<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		</table>
+		<description>The intake valves have a low lift and a high lift setting. Same as the Warm table, used while the ECU has its cold flag set. The name cold comes from the public definition and the flag was not traced.</description>
+	</table>
+
+	<table name="AVLS High Lift Throttle Threshold (Hot Oil)" category="Valve Lift (AVLS)" type="2D" userlevel="4" address="D2570">
+		<scaling units="Throttle Opening (%)" toexpr="x*1.190476190476" frexpr="x/1.190476190476" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Engine Speed" type="Y Axis" elements="7" address="D2554">
+			<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		</table>
+		<description>The intake valves have a low lift and a high lift setting. Used instead of the Warm and Cold tables when the oil is hotter than AVLS Hot Oil Mode Temperature. Factory needs full throttle until 2,000 rpm, so the engine stays in low lift longer.</description>
+	</table>
+
+	<table name="AVLS High Lift Always Above RPM" category="Valve Lift (AVLS)" type="2D" userlevel="4" address="D22D0">
+		<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="2">
+			<data>Return To Low Lift Allowed Below</data>
+			<data>Always High Lift Above</data>
+		</table>
+		<description>The intake valves have a low lift and a high lift setting. Above the second value the ECU uses high lift whatever the throttle is doing.</description>
+	</table>
+
+	<table name="AVLS High Lift Minimum RPM (Warm)" category="Valve Lift (AVLS)" type="2D" userlevel="4" address="D22F4">
+		<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="2">
+			<data>Back To Low Lift At Or Below</data>
+			<data>High Lift Allowed Above</data>
+		</table>
+		<description>The intake valves have a low lift and a high lift setting. Used with the Warm throttle table. High lift needs more rpm than the second value. At or below the first value the ECU returns to low lift.</description>
+	</table>
+
+	<table name="AVLS High Lift Minimum RPM (Cold)" category="Valve Lift (AVLS)" type="2D" userlevel="4" address="D22EC">
+		<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="2">
+			<data>Back To Low Lift At Or Below</data>
+			<data>High Lift Allowed Above</data>
+		</table>
+		<description>The intake valves have a low lift and a high lift setting. Used with the Cold throttle table. High lift needs more rpm than the second value. At or below the first value the ECU returns to low lift.</description>
+	</table>
+
+	<table name="AVLS High Lift Minimum RPM (Hot Oil) On" category="Valve Lift (AVLS)" type="2D" userlevel="4" address="D22FC">
+		<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>High Lift Allowed Above</data>
+		</table>
+		<description>The intake valves have a low lift and a high lift setting. Used with the Hot Oil throttle table. High lift needs more rpm than this.</description>
+	</table>
+
+	<table name="AVLS High Lift Minimum RPM (Hot Oil) Off" category="Valve Lift (AVLS)" type="2D" userlevel="4" address="D2300">
+		<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Back To Low Lift At Or Below</data>
+		</table>
+		<description>The intake valves have a low lift and a high lift setting. Used with the Hot Oil throttle table. At or below this rpm the ECU returns to low lift.</description>
+	</table>
+
+	<table name="AVLS Throttle Hysteresis" category="Valve Lift (AVLS)" type="2D" userlevel="4" address="D22C8">
+		<scaling units="Throttle Opening (%)" toexpr="x*1.190476190476" frexpr="x/1.190476190476" format="%.1f" inc="1" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="2">
+			<data>Warm And Cold Tables</data>
+			<data>Hot Oil Table</data>
+		</table>
+		<description>The intake valves have a low lift and a high lift setting. Added to the throttle threshold when going to high lift. Going back to low lift uses the threshold alone. This stops the lift from switching back and forth.</description>
+	</table>
+
+	<table name="AVLS Minimum Temperature" category="Valve Lift (AVLS)" type="2D" userlevel="4" address="D22B8">
+		<scaling units="Degrees F" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="5" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="2">
+			<data>Off Below</data>
+			<data>On Above</data>
+		</table>
+		<description>Valve lift switching is off when the oil is colder than this. The public definition calls it coolant temperature, but the code reads the same sensor value as the oil temperature limits.</description>
+	</table>
+
+	<table name="AVLS Hot Oil Mode Temperature" category="Valve Lift (AVLS)" type="2D" userlevel="4" address="D22C0">
+		<scaling units="Degrees F" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="5" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="2">
+			<data>Normal Mode Below</data>
+			<data>Hot Oil Mode Above</data>
+		</table>
+		<description>Above the second temperature the ECU uses the Hot Oil throttle and rpm limits. Below the first it goes back to normal. Not in the public definition.</description>
+	</table>
+
+	<table name="AVLS Minimum Oil Temperature (No Load)" category="Valve Lift (AVLS)" type="2D" userlevel="4" address="D22D8">
+		<scaling units="Degrees F" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="5" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Minimum</data>
+		</table>
+		<description>Oil temperature needed before the 3,200 rpm rule may select high lift in some no load conditions, such as revving in neutral. The exact conditions were not fully traced.</description>
+	</table>
+
+	<table name="AVLS Start Delay" category="Valve Lift (AVLS)" type="2D" userlevel="4" address="D229E">
+		<scaling units="Seconds" toexpr="x*0.008" frexpr="x/0.008" format="%.1f" inc="0.5" storagetype="uint16" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Delay</data>
+		</table>
+		<description>Time after starting during which the ECU stays in low lift. Seconds assume the run timer counts every 8 ms, as it does for other tables.</description>
+	</table>
+
+	<table name="Tau Fast Rising Load (ECT)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C80D6">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Coolant Temperature" type="Y Axis" elements="16" address="C73FC">
+			<scaling units="Coolant Temperature (Degrees F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Quick correction when load changes. Multiplier for the fuel change when load rises, by coolant temperature. Raise it if the engine goes lean on tip-in, lower it if it goes rich. Formula: Fast fuel change = Base Amount x ECT x Load x RPM. Example: a 10% Base Amount x 4.45 (factory value at 104 F) = 44.5% more fuel, with the other multipliers at 1.</description>
+	</table>
+
+	<table name="Tau Fast Rising Load (RPM)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C8138">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Engine Speed" type="Y Axis" elements="8" address="C8118">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Quick correction when load changes. Multiplier when load rises, by rpm. Raise it if the engine goes lean on tip-in, lower it if it goes rich. Formula: Fast fuel change = Base Amount x ECT x Load x RPM. Example: a 10% Base Amount x 1 (factory value at 4000 rpm) = 10% more fuel, with the other multipliers at 1.</description>
+	</table>
+
+	<table name="Tau Fast Rising Load (Load)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C8364">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Manifold Pressure" type="Y Axis" elements="11" address="C8338">
+			<scaling units="Manifold Pressure (psi absolute)" toexpr="x*1.9336775" frexpr="x/1.9336775" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Quick correction when load changes. Multiplier when load rises, by current load. Raise it if the engine goes lean on tip-in, lower it if it goes rich. Formula: Fast fuel change = Base Amount x ECT x Load x RPM. Example: a 10% Base Amount x 1 (factory value at 5.8 psi absolute) = 10% more fuel, with the other multipliers at 1.</description>
+	</table>
+
+	<table name="Tau Fast Falling Load (ECT)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C80F6">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Coolant Temperature" type="Y Axis" elements="16" address="C73FC">
+			<scaling units="Coolant Temperature (Degrees F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Quick correction when load changes. Multiplier for the fuel change when load falls, by coolant temperature. It removes fuel when you lift. Raise it if the mixture goes rich on lift, lower it if it goes lean. Formula: Fast fuel change = Base Amount x ECT x Load x RPM x High RPM (after a hard lift). Example: a 10% Base Amount x 1.7 (factory value at 104 F) = 17% less fuel, with the other multipliers at 1.</description>
+	</table>
+
+	<table name="Tau Fast Falling Load (RPM)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C8168">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Engine Speed" type="Y Axis" elements="8" address="C8148">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Quick correction when load changes. Multiplier when load falls, by rpm. It removes fuel when you lift. Raise it if the mixture goes rich on lift, lower it if it goes lean. Formula: Fast fuel change = Base Amount x ECT x Load x RPM x High RPM (after a hard lift). Example: a 10% Base Amount x 1 (factory value at 4000 rpm) = 10% less fuel, with the other multipliers at 1.</description>
+	</table>
+
+	<table name="Tau Fast Falling Load (Load)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C83A8">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Manifold Pressure" type="Y Axis" elements="11" address="C837C">
+			<scaling units="Manifold Pressure (psi absolute)" toexpr="x*1.9336775" frexpr="x/1.9336775" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Quick correction when load changes. Multiplier when load falls, by current load. It removes fuel when you lift. Raise it if the mixture goes rich on lift, lower it if it goes lean. Formula: Fast fuel change = Base Amount x ECT x Load x RPM x High RPM (after a hard lift). Example: a 10% Base Amount x 0.5 (factory value at 5.8 psi absolute) = 5% less fuel, with the other multipliers at 1.</description>
+	</table>
+
+	<table name="Tau Fast Falling Load High RPM (RPM)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C76D4">
+		<scaling units="Multiplier" toexpr="x*0.1953125" frexpr="x/0.1953125" format="%.2f" inc="0.05" storagetype="uint8"/>
+		<table name="Engine Speed" type="Y Axis" elements="10" address="C76AC">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Quick correction when load changes. Extra multiplier after a hard lift at high rpm. Formula: Fast fuel change = Base Amount x ECT x Load x RPM x High RPM (after a hard lift). Example: a 10% Base Amount x 0.98 (factory value at 5600 rpm) = 9.8% less fuel, with the other multipliers at 1.</description>
+	</table>
+
+	<table name="Tau Fast Base Amount (Load Change)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C831C">
+		<scaling units="Fuel Change (%)" toexpr="(x*0.048828125)-1600" frexpr="(x+1600)/0.048828125" format="%.1f" inc="1" storagetype="uint16" endian="big"/>
+		<table name="Load Change" type="Y Axis" elements="13" address="C82E8">
+			<scaling units="Load Change (psi)" toexpr="x*1.9336775" frexpr="x/1.9336775" format="%.3f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Quick correction when load changes. Base fuel change by how much load changed over two cylinder firings. Positive adds fuel, negative removes it. The other Fast tables multiply it. Formula: Fast fuel change = this table x ECT x Load x RPM. Falling load also uses High RPM after a hard lift. Example: a load rise of 1.45 psi gives 25% here (factory). With an ECT multiplier of 1.5 and the others at 1, that is 37.5% more fuel.</description>
+	</table>
+
+	<table name="Tau Fast Minimum Load Change (RPM)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C8490">
+		<scaling units="Load Change (psi)" toexpr="x*0.000118022308" frexpr="x/0.000118022308" format="%.3f" inc="0.001" storagetype="uint16" endian="big"/>
+		<table name="Engine Speed" type="Y Axis" elements="8" address="C8470">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Quick correction when load changes. Load changes smaller than this are ignored, by rpm. Keeps sensor noise from triggering it. Example: at 2400 rpm the factory value ignores any change smaller than 0.054 psi.</description>
+	</table>
+
+	<table name="Tau Slow Rising Load (ECT/Load)" category="Fueling - Transient (Tau)" type="3D" userlevel="4" address="CA4C8">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Coolant Temperature" type="X Axis" elements="16" address="C73FC">
+			<scaling units="Coolant Temperature (Degrees F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<table name="Manifold Pressure" type="Y Axis" elements="3" address="CA4BC">
+			<scaling units="Manifold Pressure (psi absolute)" toexpr="x*1.9336775" frexpr="x/1.9336775" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Longer correction that follows a slower average of load. Multiplier for the fuel change when load rises, by coolant temperature and load. Raise it if the engine goes lean on tip-in, lower it if it goes rich. Formula: Slow fuel change = (load difference in psi / 1.93) x Gain x ECT/Load x Load x RPM. Example: load 1.93 psi above its average x 0.03 (gain) x 2.6 (factory value at 104 F and 9.67 psi absolute) = 7.8% more fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Slow Rising Load (RPM)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C81B8">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Engine Speed" type="Y Axis" elements="8" address="C8198">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Longer correction that follows a slower average of load. Multiplier when load rises, by rpm. Raise it if the engine goes lean on tip-in, lower it if it goes rich. Formula: Slow fuel change = (load difference in psi / 1.93) x Gain x ECT/Load x Load x RPM. Example: load 1.93 psi above its average x 0.03 (gain) x 2.6 (factory ECT/Load value at 104 F) x 1 (factory value here at 4000 rpm) = 7.8% more fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Slow Rising Load (Load)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C83DC">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Manifold Pressure" type="Y Axis" elements="7" address="C83C0">
+			<scaling units="Manifold Pressure (psi absolute)" toexpr="x*1.9336775" frexpr="x/1.9336775" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Longer correction that follows a slower average of load. Multiplier when load rises, by current load. Raise it if the engine goes lean on tip-in, lower it if it goes rich. Formula: Slow fuel change = (load difference in psi / 1.93) x Gain x ECT/Load x Load x RPM. Example: load 1.93 psi above its average x 0.03 (gain) x 2.6 (factory ECT/Load value at 104 F) x 1 (factory value here at 7.73 psi absolute) = 7.8% more fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Slow Falling Load (ECT)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C8178">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Coolant Temperature" type="Y Axis" elements="16" address="C73FC">
+			<scaling units="Coolant Temperature (Degrees F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Longer correction that follows a slower average of load. Multiplier for the fuel change when load falls, by coolant temperature. It removes fuel when you lift. Raise it if the mixture goes rich on lift, lower it if it goes lean. Formula: Slow fuel change = (load difference in psi / 1.93) x Gain x ECT x Load x RPM x High RPM (after a hard lift). Example: load 1.93 psi below its average x 0.02 (gain) x 11 (factory value at 104 F) = 22% less fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Slow Falling Load (RPM)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C81E8">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Engine Speed" type="Y Axis" elements="8" address="C81C8">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Longer correction that follows a slower average of load. Multiplier when load falls, by rpm. It removes fuel when you lift. Raise it if the mixture goes rich on lift, lower it if it goes lean. Formula: Slow fuel change = (load difference in psi / 1.93) x Gain x ECT x Load x RPM x High RPM (after a hard lift). Example: load 1.93 psi below its average x 0.02 (gain) x 11 (factory ECT value at 104 F) x 1 (factory value here at 4000 rpm) = 22% less fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Slow Falling Load (Load)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C8408">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Manifold Pressure" type="Y Axis" elements="7" address="C83EC">
+			<scaling units="Manifold Pressure (psi absolute)" toexpr="x*1.9336775" frexpr="x/1.9336775" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Longer correction that follows a slower average of load. Multiplier when load falls, by current load. It removes fuel when you lift. Raise it if the mixture goes rich on lift, lower it if it goes lean. Formula: Slow fuel change = (load difference in psi / 1.93) x Gain x ECT x Load x RPM x High RPM (after a hard lift). Example: load 1.93 psi below its average x 0.02 (gain) x 11 (factory ECT value at 104 F) x 0.4 (factory value here at 4.35 psi absolute) = 8.8% less fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Slow Falling Load High RPM (RPM)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C7708">
+		<scaling units="Multiplier" toexpr="x*0.1953125" frexpr="x/0.1953125" format="%.2f" inc="0.05" storagetype="uint8"/>
+		<table name="Engine Speed" type="Y Axis" elements="10" address="C76E0">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Longer correction that follows a slower average of load. Extra multiplier after a hard lift at high rpm. Formula: Slow fuel change = (load difference in psi / 1.93) x Gain x ECT x Load x RPM x High RPM (after a hard lift). Example: load 1.93 psi below its average x 0.02 (gain) x 11 (factory ECT value at 104 F) x 0.98 (factory value here at 5600 rpm) = 21.6% less fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Third Rising Load (ECT)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C81F8">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Coolant Temperature" type="Y Axis" elements="16" address="C73FC">
+			<scaling units="Coolant Temperature (Degrees F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Small extra correction. Multiplier for the fuel change when load rises, by coolant temperature. Formula: Third fuel change = (load difference in psi / 1.93) x Gain x ECT x Load x RPM. Example: load 1.93 psi above its average x 0.005 (gain) x 9.2 (factory value at 104 F) = 4.6% more fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Third Rising Load (RPM)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C8258">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Engine Speed" type="Y Axis" elements="8" address="C8238">
+			<scaling units="Engine Speed (RPM)" toexpr="x" frexpr="x" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Small extra correction. Multiplier when load rises, by rpm. Formula: Third fuel change = (load difference in psi / 1.93) x Gain x ECT x Load x RPM. Example: load 1.93 psi above its average x 0.005 (gain) x 9.2 (factory ECT value at 104 F) x 1 (factory value here at 4000 rpm) = 4.6% more fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Third Rising Load (Load)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C8434">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Manifold Pressure" type="Y Axis" elements="7" address="C8418">
+			<scaling units="Manifold Pressure (psi absolute)" toexpr="x*1.9336775" frexpr="x/1.9336775" format="%.2f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Small extra correction. Multiplier when load rises, by current load.</description>
+	</table>
+
+	<table name="Tau After Start Multiplier (ECT)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C8500">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Coolant Temperature" type="Y Axis" elements="16" address="C743C">
+			<scaling units="Coolant Temperature (Degrees F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Multiplies the whole transient correction just after starting, by coolant temperature. It fades back to 1. Rising load only: when fuel is being removed the ECU uses 1. Formula: total Tau fuel change = (Fast + Slow + Third) x (After Start Multiplier + After Start Cold Adder). Example: right after a start at 32 F, factory values give 2.6 + 1.75 = 4.35, so 5% added fuel becomes 21.8%. Capped at 8.</description>
+	</table>
+
+	<table name="Tau After Start Cold Adder (ECT)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C8520">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Coolant Temperature" type="Y Axis" elements="16" address="C743C">
+			<scaling units="Coolant Temperature (Degrees F)" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="1" storagetype="float" endian="big"/>
+		</table>
+		<description>Added to Tau After Start Multiplier on a cold engine, by coolant temperature. It fades to 0. Rising load only. Formula: total Tau fuel change = (Fast + Slow + Third) x (After Start Multiplier + After Start Cold Adder). Example: right after a start at 32 F, factory values give 2.6 + 1.75 = 4.35, so 5% added fuel becomes 21.8%. Capped at 8.</description>
+	</table>
+
+	<table name="Tau Slow Rising Load Gain" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C6DD4">
+		<scaling units="Gain" toexpr="x" frexpr="x" format="%.4f" inc="0.001" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Value</data>
+		</table>
+		<description>Longer correction that follows a slower average of load. Overall gain when load rises. Scales every Slow Rising table at once. 0 turns it off. Formula: Slow fuel change = (load difference in psi / 1.93) x Gain x ECT/Load x Load x RPM. Example: load 1.93 psi above its average x 0.03 (factory gain) x 2.6 (factory ECT/Load value at 104 F) = 7.8% more fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Slow Falling Load Gain" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C6DD8">
+		<scaling units="Gain" toexpr="x" frexpr="x" format="%.4f" inc="0.001" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Value</data>
+		</table>
+		<description>Longer correction that follows a slower average of load. Overall gain when load falls. Scales every Slow Falling table at once. 0 turns it off. Formula: Slow fuel change = (load difference in psi / 1.93) x Gain x ECT x Load x RPM x High RPM (after a hard lift). Example: load 1.93 psi below its average x 0.02 (factory gain) x 11 (factory ECT value at 104 F) = 22% less fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Third Rising Load Gain" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C6DDC">
+		<scaling units="Gain" toexpr="x" frexpr="x" format="%.4f" inc="0.001" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Value</data>
+		</table>
+		<description>Small extra correction. Overall gain when load rises. 0 turns it off. Formula: Third fuel change = (load difference in psi / 1.93) x Gain x ECT x Load x RPM. Example: load 1.93 psi above its average x 0.005 (factory gain) x 9.2 (factory ECT value at 104 F) = 4.6% more fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Start Delay (Driving)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C6C1E">
+		<scaling units="Seconds" toexpr="x*0.008" frexpr="x/0.008" format="%.2f" inc="0.1" storagetype="uint16" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Value</data>
+		</table>
+		<description>Time after starting before transient fueling begins, if the throttle has been touched or a gear selected.</description>
+	</table>
+
+	<table name="Tau Start Delay (Idling)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C6C20">
+		<scaling units="Seconds" toexpr="x*0.008" frexpr="x/0.008" format="%.2f" inc="0.1" storagetype="uint16" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Value</data>
+		</table>
+		<description>Time after starting before transient fueling begins, if the car is left idling.</description>
+	</table>
+
+	<table name="Tau Third Falling Load (ECT)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C8218">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Coolant Temperature" type="Y Axis" elements="16" address="C73FC">
+			<scaling units="Degrees F" toexpr="(x*1.8)+32" frexpr="(x-32)/1.8" format="%.0f" inc="5" storagetype="float" endian="big"/>
+		</table>
+		<description>Small extra correction. Multiplier for the fuel change when load falls, by coolant temperature. Formula: Third fuel change = (load difference in psi / 1.93) x Gain x ECT x Load x RPM. Example: load 1.93 psi below its average x 0.015 (gain) x 6.50 (factory ECT value at 104 F) = 9.7% less fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Third Falling Load (RPM)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C8288">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Engine Speed" type="Y Axis" elements="8" address="C8268">
+			<scaling units="RPM" toexpr="x" frexpr="x" format="%.0f" inc="50" storagetype="float" endian="big"/>
+		</table>
+		<description>Small extra correction. Multiplier when load falls, by rpm. Formula: Third fuel change = (load difference in psi / 1.93) x Gain x ECT x Load x RPM. Example: load 1.93 psi below its average x 0.015 (gain) x 6.50 (factory ECT value at 104 F) = 9.7% less fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Third Falling Load (Load)" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C8460">
+		<scaling units="Multiplier" toexpr="x*0.00048828125" frexpr="x/0.00048828125" format="%.2f" inc="0.05" storagetype="uint16" endian="big"/>
+		<table name="Manifold Pressure" type="Y Axis" elements="7" address="C8444">
+			<scaling units="psi absolute" toexpr="x*1.9336775" frexpr="x/1.9336775" format="%.2f" inc="0.5" storagetype="float" endian="big"/>
+		</table>
+		<description>Small extra correction. Multiplier when load falls, by current load. Formula: Third fuel change = (load difference in psi / 1.93) x Gain x ECT x Load x RPM. Example: load 1.93 psi below its average x 0.015 (gain) x 6.50 (factory ECT value at 104 F) = 9.7% less fuel, with the others at 1.</description>
+	</table>
+
+	<table name="Tau Third Falling Load Gain" category="Fueling - Transient (Tau)" type="2D" userlevel="4" address="C6DE0">
+		<scaling units="Gain" toexpr="x" frexpr="x" format="%.4f" inc="0.001" storagetype="float" endian="big"/>
+		<table name="Static Y Axis" type="Static Y Axis" elements="1">
+			<data>Value</data>
+		</table>
+		<description>Small extra correction. Overall gain when load falls. 0 turns it off. Formula: Third fuel change = (load difference in psi / 1.93) x Gain x ECT x Load x RPM. Example: load 1.93 psi below its average x 0.015 (gain) x 6.50 (factory ECT value at 104 F) = 9.7% less fuel, with the others at 1.</description>
+	</table>
+
+</rom>
