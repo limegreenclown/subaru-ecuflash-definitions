@@ -8,7 +8,7 @@ Most of what is here rests on work other people did first. This project expands 
 The table names, scalings, descriptions and most of the original addresses come from the public Subaru definitions developed on the [RomRaider forum](http://www.romraider.com) and in SubaruDefs: [Merp](https://github.com/Merp/SubaruDefs), [RomRaider](https://github.com/RomRaider/SubaruDefs) and [TD-D](https://github.com/TD-D/SubaruDefs) (Alpha branch).
 
 - `base/32BITBASE_plus.xml` is the community 32BITBASE with edited descriptions.
-- `base/A2WC521N.xml` and `base/A2WF200N.xml` are existing community definitions, included as they were found because the Outback files need them.
+- `base/A2WC521N.xml` and `base/A2WF200N.xml` are community definitions in the versions Tactrix cleaned up and merged from the RomRaider Alpha branch in 2014. They are included unchanged because the Outback files need them.
 - The 2018 STI and 2010 Impreza files start from the TD-D Alpha branch definitions.
 - The Forester file also uses table names and addresses from RomRaider's AZ1G101R definition.
 
@@ -29,7 +29,7 @@ Shared the only S209 ROM read found, which made that definition possible.
 ## Tools
 
 **ECUFlash, by Tactrix**
-The editor these definitions are written for.
+The editor these definitions are written for. Tactrix also prepared the 2014 versions of the Outback base files.
 
 **Claude, by Anthropic**
 Used to match tables between ROMs, trace code, write help text and write the notes.

@@ -49,7 +49,7 @@ No ROM files. They are copyrighted, and a ROM read from a car can contain its VI
 
 ## Credits
 
-This builds on work by the RomRaider community and SubaruDefs contributors (Merp, RomRaider, TD-D), Riley McDowell's OpenFlatFour, Dmitry Ilatovsky's DimeMod and MattPerser's SubaruRoms. Claude (Anthropic) helped match tables, trace code and write the notes.
+This builds on work by the RomRaider community and SubaruDefs contributors (Merp, RomRaider, TD-D), Tactrix, Riley McDowell's OpenFlatFour, Dmitry Ilatovsky's DimeMod and MattPerser's SubaruRoms. Claude (Anthropic) helped match tables, trace code and write the notes.
 
 **See [CREDITS.md](CREDITS.md) for who did what.** Please keep the credits if you share these files.
 
