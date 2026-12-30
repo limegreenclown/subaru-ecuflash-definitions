@@ -10,6 +10,8 @@ Match the internal ID of your ROM, not just the car. The same car can have sever
 
 | Car | ROM ID | File | Also needs |
 |---|---|---|---|
+| 2005 Legacy GT, manual | A2WC521N | `stock/A2WC521N.xml` | base |
+| 2006 Legacy GT, manual | A2WF200N | `stock/A2WF200N.xml` | base |
 | 2005 Outback XT, manual | A2WC522S | `stock/A2WC522S_plus.xml` | `A2WC521N.xml`, base |
 | 2006 Outback XT, manual | A2WF200S | `stock/A2WF200S_plus.xml` | `A2WF200N.xml`, base |
 | 2009 Forester XT, automatic | AZ1G101R | `stock/AZ1G101R_plus.xml` | base |
@@ -22,7 +24,7 @@ Match the internal ID of your ROM, not just the car. The same car can have sever
 | 2009 Forester XT with DimeMod | ZZ1G101R_DM24000 | `dimemod/ZZ1G101R_DM24000_EF_plus.xml` | `AZ1G101R_plus.xml`, base |
 | 2015 STI with DimeMod | ZE5R101V_DM23100 | `dimemod/ZE5R101V_DM23100_EF_plus_AVCS.xml` | `AE5R101V_plus.xml`, base |
 
-"Base" is `base/32BITBASE_plus.xml`. The DimeMod files are only useful with a DimeMod ROM.
+"Base" is `base/32BITBASE_plus.xml`. The two Legacy GT files are the existing public definitions, not expanded. They are here because the Outback files build on them. The DimeMod files are only useful with a DimeMod ROM.
 
 ## Install
 
