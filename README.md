@@ -16,6 +16,7 @@ Match the internal ID of your ROM, not just the car. The same car can have sever
 | 2006 Outback XT, manual | A2WF200S | `stock/A2WF200S_plus.xml` | `A2WF200N.xml`, base |
 | 2009 Forester XT, automatic | AZ1G101R | `stock/AZ1G101R_plus.xml` | base |
 | 2010 Impreza 2.5i, automatic | EZ1GB10H | `stock/EZ1GB10H_plus.xml` | base |
+| 2008/09 STI, manual | AZ1G202I | `stock/AZ1G202I_plus.xml` | base |
 | 2015 STI, earlier ROM | AE5R100V | `stock/AE5R100V_plus.xml` | base |
 | 2015 STI, later ROM | AE5R101V | `stock/AE5R101V_plus.xml` | base |
 | 2016 STI | AE5T200V | `stock/AE5T200V_plus_AVCS.xml` | base |
@@ -40,6 +41,7 @@ Match the internal ID of your ROM, not just the car. The same car can have sever
 - [2005 and 2006 Outback XT](notes/outback-xt-2005-2006.md)
 - [2009 Forester XT](notes/forester-xt-2009.md)
 - [2010 Impreza 2.5i, including valve lift (AVLS)](notes/impreza-2.5i-2010.md)
+- [2008/09 STI](notes/sti-2008-2009.md)
 - [2015 and 2016 STI](notes/sti-2015-2016.md)
 - [2018 STI](notes/sti-2018.md)
 - [S209 and its factory strategy](notes/sti-s209.md)
