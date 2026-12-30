@@ -11,6 +11,7 @@ The table names, scalings, descriptions and most of the original addresses come 
 - `stock/A2WC521N.xml` and `stock/A2WF200N.xml` are community definitions in the versions Tactrix cleaned up and merged from the RomRaider Alpha branch in 2014. They are included unchanged because the Outback files need them.
 - The 2018 STI and 2010 Impreza files start from the TD-D Alpha branch definitions.
 - The Forester file also uses table names and addresses from RomRaider's AZ1G101R definition.
+- The 2008/09 STI file starts from RomRaider's AZ1G201I definition, with its extended tables ported from the Forester file (same ECU generation and model year).
 
 **DimeMod, by Dmitry Ilatovsky**
 The DimeMod ROMs, their features and the original ZE5R101V_DM23100 and ZZ1G101R_DM24000 definitions. The files in `dimemod/` are expanded versions of those definitions. They only work with a DimeMod ROM, which has to be bought from its author. If you are the author and want them changed or removed, open an issue and they will be.
