@@ -49,11 +49,8 @@ No ROM files. They are copyrighted, and a ROM read from a car can contain its VI
 
 ## Credits
 
-This builds on other people's work:
+This builds on work by the RomRaider community and SubaruDefs contributors (Merp, RomRaider, TD-D), Riley McDowell's OpenFlatFour, Dmitry Ilatovsky's DimeMod and MattPerser's SubaruRoms. Claude (Anthropic) helped match tables, trace code and write the notes.
 
-- [SubaruDefs](https://github.com/TD-D/SubaruDefs) and the RomRaider community: the public definitions and the original 32BITBASE. `A2WC521N.xml` and `A2WF200N.xml` are existing public definitions, included because the Outback files need them.
-- OpenFlatFour: the AE5T110V decompile used to identify many tables.
-- [SubaruRoms](https://github.com/MattPerser/SubaruRoms): stock ROMs used for comparison.
-- DimeMod: the original definitions for its ROMs.
+**See [CREDITS.md](CREDITS.md) for who did what.** Please keep the credits if you share these files.
 
-The definitions and notes were made with help from Claude (Anthropic) and matched to each ROM by comparing machine code and data. If something is wrong, open an issue with your ROM ID and the table name.
+If something is wrong, open an issue with your ROM ID and the table name.
